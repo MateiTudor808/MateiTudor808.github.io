@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>1ZERO1 · TikTok</title>
+<style>
+:root{--ink:#0b0b0c;--mute:#8a8a8e;--line:#e9e9ec;--bg:#fff;--acc:#8c1d40}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:20}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+section{padding:22vh 0}
+.k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:28px}
+h1{font-size:clamp(52px,11vw,148px);line-height:.92;letter-spacing:-.045em;font-weight:600}
+h2{font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:-.035em;font-weight:600;max-width:14ch}
+.p{font-size:clamp(17px,1.9vw,21px);color:#3a3a3e;max-width:36ch;margin-top:28px}
+.src{font-size:12px;color:var(--mute);margin-top:56px;max-width:70ch}
+.src a{color:var(--mute)}
+/* reveal */
+.r{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.r.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+.w span{display:inline-block;opacity:0;transform:translateY(.4em);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.w.in span{opacity:1;transform:none}
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 40px}
+.hero .top{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.hero .scroll{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
+.hero .scroll i{display:block;width:1px;height:36px;background:var(--ink);animation:dn 1.8s infinite}
+@keyframes dn{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* big number */
+.big{font-size:clamp(90px,22vw,300px);font-weight:600;letter-spacing:-.06em;line-height:.85;font-variant-numeric:tabular-nums}
+.big small{font-size:.32em;letter-spacing:-.02em}
+/* sticky story */
+.story{height:300vh;position:relative}
+.story .pin{position:sticky;top:0;height:100svh;display:flex;align-items:center}
+.story .steps{position:relative;width:100%}
+.story .s{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transition:opacity .6s}
+.story .s.on{opacity:1}
+/* table-chart */
+.rows{margin-top:64px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:180px 1fr 120px;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.row .t{height:2px;background:var(--line);position:relative}
+.row .t b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ink);transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.row.me{font-weight:600}.row.me .t b{background:var(--acc)}.row.me .n{color:var(--acc)}
+.row small{display:block;color:var(--mute);font-size:12px;font-weight:400}
+/* grid stats */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px}
+.stat b{display:block;font-size:clamp(40px,6vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stat>span{display:block;color:var(--mute);font-size:14px;margin-top:12px;max-width:24ch}
+/* directions */
+.dirs{margin-top:72px}
+.dirx{display:grid;grid-template-columns:80px 1fr 1fr;gap:32px;padding:40px 0;border-top:1px solid var(--line);align-items:baseline}
+.dirx .no{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.dirx h3{font-size:clamp(26px,3.4vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.05}
+.dirx q{display:block;font-size:18px;margin-bottom:10px;quotes:"„" "”"}
+.dirx p{color:#55555a;font-size:15px}
+/* clips */
+.clips{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:72px 28px 28px;margin:0 -28px;scrollbar-width:none}
+.clips::-webkit-scrollbar{display:none}
+.phone{flex:0 0 300px;scroll-snap-align:center;aspect-ratio:9/16;border-radius:34px;background:var(--c,#111);color:#fff;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.phone:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.45));pointer-events:none}
+.phone *{position:relative;z-index:1}
+.phone .tg{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
+.phone .hk{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.phone ol{list-style:none;font-size:13px;opacity:.9;border-left:1px solid rgba(255,255,255,.4);padding-left:12px}
+.phone ol li{margin-bottom:6px}
+.phone .pr{font-size:12px;opacity:.75;border-top:1px solid rgba(255,255,255,.3);padding-top:10px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+/* two accounts */
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:72px;border:1px solid var(--line)}
+.acc div{background:#fff;padding:40px}
+.acc b{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:18px}
+.acc h3{font-size:30px;letter-spacing:-.03em;font-weight:600;margin-bottom:10px}
+.acc p{color:#55555a}
+/* timeline */
+.tl{position:relative;margin-top:72px;padding-left:40px}
+.tl:before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl .fill{position:absolute;left:6px;top:8px;width:1px;background:var(--ink);height:0}
+.tl .it{position:relative;padding:0 0 48px}
+.tl .it:before{content:"";position:absolute;left:-39px;top:9px;width:11px;height:11px;border-radius:50%;background:#fff;border:1px solid var(--ink)}
+.tl .m{font-size:13px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
+.tl h4{font-size:24px;letter-spacing:-.02em;font-weight:600;margin:6px 0}
+.tl p{color:#55555a;max-width:52ch}
+/* list */
+.kp{margin-top:56px;border-top:1px solid var(--ink)}
+.kp div{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);font-size:18px}
+.kp span{color:var(--mute);font-size:15px;text-align:right;max-width:44ch}
+footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
+@media(max-width:720px){
+ section{padding:16vh 0}
+ .row{grid-template-columns:110px 1fr 70px;gap:12px;font-size:14px}
+ .g3{grid-template-columns:1fr;gap:40px}
+ .dirx{grid-template-columns:1fr;gap:10px;padding:32px 0}
+ .acc{grid-template-columns:1fr}
+ .phone{flex-basis:78vw}
+ .kp div{flex-direction:column;gap:4px}.kp span{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){.r,.w span{opacity:1;transform:none;transition:none}.row .t b{transition:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+
+<div class="wrap">
+<header class="hero">
+  <div class="top"><span>1ZERO1 × TikTok</span><span>Matei Tudor · decembrie 2026</span></div>
+  <h1 class="w" data-w>Uniforma ta, pe TikTok.</h1>
+  <div class="scroll"><i></i>Derulează</div>
+</header>
+</div>
+
+<!-- 1 -->
+<section><div class="wrap">
+  <div class="k r">01 · Ce am observat</div>
+  <h2 class="w" data-w>Brandurile mari nu cresc din contul lor.</h2>
+  <p class="p r d1">Un clip obișnuit FIGS ajunge la aproximativ 1,5% dintre urmăritorii brandului. Vânzările vin prin oamenii care poartă uniforma.</p>
+  <div class="rows" id="chart">
+    <div class="row"><div>lululemon<small>1,6 mil. urmăritori</small></div><div class="t"><b data-v="20500"></b></div><div class="n">20.500</div></div>
+    <div class="row"><div>FIGS<small>524.900 urmăritori</small></div><div class="t"><b data-v="8000"></b></div><div class="n">8.000</div></div>
+    <div class="row"><div>Adanola<small>178.400 urmăritori</small></div><div class="t"><b data-v="6700"></b></div><div class="n">6.700</div></div>
+    <div class="row"><div>Vuori<small>666.300 urmăritori</small></div><div class="t"><b data-v="4600"></b></div><div class="n">4.600</div></div>
+    <div class="row me"><div>1ZERO1<small>885 urmăritori</small></div><div class="t"><b data-v="3078"></b></div><div class="n">3.078</div></div>
+    <div class="row"><div>Jaanuu<small>20.900 urmăritori</small></div><div class="t"><b data-v="500"></b></div><div class="n">500</div></div>
+    <div class="row"><div>Doctor în Uniformă<small>3.316 urmăritori</small></div><div class="t"><b data-v="337"></b></div><div class="n">337</div></div>
+  </div>
+  <p class="hint">Vizualizări la un clip obișnuit (mediana ultimelor 12–15 clipuri de pe profil), citite pe 16.12.2026.</p>
+</div></section>
+
+<!-- 2 sticky -->
+<div class="story" id="story">
+  <div class="pin"><div class="wrap steps" style="height:70vh">
+    <div class="s on"><div class="k">02 · 1ZERO1 azi</div><div class="big"><span data-c="348">0</span><small>%</small></div><p class="p">Un clip 1ZERO1 are de trei ori și jumătate mai multe vizualizări decât urmăritori are contul. TikTok arată deja clipurile la oameni noi.</p></div>
+    <div class="s"><div class="k">02 · 1ZERO1 azi</div><div class="big"><span data-c="885">0</span></div><p class="p">Doar atâția urmăritori. Oamenii văd clipurile, dar nu au un motiv să se aboneze: nu există o serie, un ritm sau o față.</p></div>
+    <div class="s"><div class="k">02 · 1ZERO1 azi</div><div class="big">4 aug.</div><p class="p">Data ultimului clip. De patru luni, contul tace.</p></div>
+  </div></div>
+</div>
+
+<!-- 3 -->
+<section><div class="wrap">
+  <div class="k r">03 · Publicul</div>
+  <h2 class="w" data-w>8,71 milioane de români pe TikTok.</h2>
+  <div class="g3">
+    <div class="stat r"><b><span data-c="57">0</span>%</b><span>din adulții din România pot fi atinși cu reclame TikTok</span></div>
+    <div class="stat r d1"><b><span data-c="58.3" data-d="1">0</span>%</b><span>din acest public sunt femei</span></div>
+    <div class="stat r d2"><b>+<span data-c="7.5" data-d="1">0</span>%</b><span>creștere într-un singur an</span></div>
+  </div>
+</div></section>
+
+<!-- 4 -->
+<section><div class="wrap">
+  <div class="k r">04 · Modelul FIGS</div>
+  <h2 class="w" data-w>Medici, nu influenceri.</h2>
+  <p class="p r d1">FIGS a avut vânzări de 631 de milioane de dolari în 2025. Reclamele lor rulează de pe conturile medicilor-ambasadori, fiecare cu codul lui de reducere.</p>
+  <div class="g3">
+    <div class="stat r"><b>$<span data-c="631">0</span>M</b><span>vânzări în 2025, +13,6%</span></div>
+    <div class="stat r d1"><b><span data-c="2.92" data-d="2">0</span>M</b><span>clienți activi</span></div>
+    <div class="stat r d2"><b>+<span data-c="134">0</span>%</b><span>vizionări complete la Spark Ads față de reclamele obișnuite (test TikTok)</span></div>
+  </div>
+</div></section>
+
+<!-- 5 -->
+<section><div class="wrap">
+  <div class="k r">05 · Ce spunem</div>
+  <h2 class="w" data-w>Cinci direcții.</h2>
+  <div class="dirs">
+    <div class="dirx r"><div class="no">01</div><h3>Tura ta, în 1ZERO1</h3><div><q>Arăți impecabil și la ora 19:00.</q><p>Confort de-a lungul unei ture de 8–12 ore. LINEA: elastic, rezistent la șifonare.</p></div></div>
+    <div class="dirx r"><div class="no">02</div><h3>Mărimea ta, din prima</h3><div><q>Am 1,65 m și port S.</q><p>Oameni reali, cu înălțimea și mărimea scrise pe ecran. Mai puține retururi din cauza mărimii.</p></div></div>
+    <div class="dirx r"><div class="no">03</div><h3>Culoarea ta</h3><div><q>Echipa sangria sau echipa forest?</q><p>Peste 20 de nuanțe. Culoarea devine motivul de cumpărare.</p></div></div>
+    <div class="dirx r"><div class="no">04</div><h3>Făcut în Craiova</h3><div><q>De la rola de material la tura ta.</q><p>Atelierul și oamenii din spate. Ce n-are niciun brand importat.</p></div></div>
+    <div class="dirx r"><div class="no">05</div><h3>Prima uniformă</h3><div><q>Prima zi de rezidențiat.</q><p>Studenți și rezidenți: momentul în care devii medic.</p></div></div>
+  </div>
+</div></section>
+
+<!-- 6 clips -->
+<section style="padding-bottom:12vh"><div class="wrap">
+  <div class="k r">06 · Exemple de clipuri</div>
+  <h2 class="w" data-w>Opt clipuri, gata de filmat.</h2>
+  <p class="hint r">Glisează →</p>
+  <div class="clips">
+    <div class="phone" style="--c:#2b2f36"><span class="tg">01 · Tura</span><div class="hk">„07:00 → 19:00.<br>Tot ca la început.”</div><ol><li>07:00 trage pantalonii</li><li>11:00 aleargă pe hol</li><li>15:00 aplecat la pat</li><li>19:00 aceeași ținută</li></ol><div class="pr">LINEA · 230 lei · creator</div></div>
+    <div class="phone" style="--c:#3d4a5c"><span class="tg">02 · Tura</span><div class="hk">„Câte lucruri încap în 4 buzunare?”</div><ol><li>pix, foarfecă</li><li>telefon, carnețel</li><li>contor pe ecran: 1… 9</li></ol><div class="pr">LINEA · 4 buzunare · serie</div></div>
+    <div class="phone" style="--c:#6b6f76"><span class="tg">03 · Mărimea</span><div class="hk">„Am 1,65 și port S.”</div><ol><li>trei înălțimi, același model</li><li>1,58 · XS</li><li>1,65 · S</li><li>1,74 · M</li></ol><div class="pr">Oameni reali · niciodată AI</div></div>
+    <div class="phone" style="--c:#8c1d40"><span class="tg">04 · Culoarea</span><div class="hk">„Echipa sangria sau echipa forest?”</div><ol><li>ecran împărțit</li><li>două colege, câte o culoare</li><li>„Votează în comentarii”</li></ol><div class="pr">ANORA / OPAL · 210 lei</div></div>
+    <div class="phone" style="--c:#5b2a4a"><span class="tg">05 · Culoarea</span><div class="hk">„Aceeași bluză, trei ținute.”</div><ol><li>cordon în față</li><li>în lateral</li><li>la spate</li></ol><div class="pr">CELESTE · 210 lei</div></div>
+    <div class="phone" style="--c:#a08670"><span class="tg">06 · Craiova</span><div class="hk">„De la rola de material la tura ta.”</div><ol><li>foarfeca, sunet clar</li><li>croit, cusut, călcat</li><li>uniforma pe un medic</li></ol><div class="pr">Filmare în atelier</div></div>
+    <div class="phone" style="--c:#2f4f3a"><span class="tg">07 · Prima zi</span><div class="hk">„Prima zi de rezidențiat. Prima uniformă.”</div><ol><li>cutia 1ZERO1 pe pat</li><li>proba în oglindă</li><li>ușa spitalului</li></ol><div class="pr">Set complet · Student Club</div></div>
+    <div class="phone" style="--c:#14181f"><span class="tg">08 · AI</span><div class="hk">„Aceeași uniformă, 6 culori.”</div><ol><li>un cadru real</li><li>culoarea se schimbă pe ritm</li><li>verificată cu produsul</li></ol><div class="pr">Fără ședință foto · etichetat AI</div></div>
+  </div>
+</div></section>
+
+<!-- 7 -->
+<section><div class="wrap">
+  <div class="k r">07 · Cum lucrăm</div>
+  <h2 class="w" data-w>Două conturi. Cinci oameni.</h2>
+  <div class="acc r">
+    <div><b>@1zero1.ro · existent</b><h3>Reclame</h3><p>Reclamele plătite din TikTok Ads Manager. Din ianuarie 2026, orice campanie trebuie legată de un cont.</p></div>
+    <div><b>Cont nou</b><h3>Organic</h3><p>Serii, creatori, culise. Nicio reclamă, ca să crească curat.</p></div>
+  </div>
+  <div class="g3">
+    <div class="stat r"><b>5</b><span>creatori din lumea medicală până la 15 februarie, fiecare cu codul lui</span></div>
+    <div class="stat r d1"><b>1</b><span>zi de filmare 1ZERO1, cam 15 clipuri: model, videograf, locație, editor</span></div>
+    <div class="stat r d2"><b>3</b><span>clipuri pe săptămână pe contul organic</span></div>
+  </div>
+</div></section>
+
+<!-- 8 timeline -->
+<section><div class="wrap">
+  <div class="k r">08 · Calendar</div>
+  <h2 class="w" data-w>Primele patru luni.</h2>
+  <div class="tl" id="tl"><div class="fill" id="fill"></div>
+    <div class="it r"><div class="m">Decembrie</div><h4>Pregătire</h4><p>Contul nou, lista de creatori, fraza de final.</p></div>
+    <div class="it r"><div class="m">Ianuarie</div><h4>Primele 12 clipuri</h4><p>3 pe săptămână. Contractele cu creatorii.</p></div>
+    <div class="it r"><div class="m">Până la 15 februarie</div><h4>5 creatori și filmarea</h4><p>Cerința din brief, îndeplinită.</p></div>
+    <div class="it r"><div class="m">Martie</div><h4>30+ clipuri</h4><p>Alegem cele 5 care au mers cel mai bine.</p></div>
+    <div class="it r"><div class="m">Aprilie</div><h4>Reclame</h4><p>Clipurile câștigătoare devin Spark Ads.</p></div>
+  </div>
+</div></section>
+
+<!-- 9 -->
+<section><div class="wrap">
+  <div class="k r">09 · Ce măsurăm</div>
+  <h2 class="w" data-w>Bani, nu doar vizualizări.</h2>
+  <div class="kp r">
+    <div>Cât din clip se vede<span>dacă începutul ține omul în fața ecranului</span></div>
+    <div>Salvări și distribuiri<span>oamenii vor să revină sau să-l arate unui coleg</span></div>
+    <div>Vizite pe site<span>de la „am văzut” la „vreau”</span></div>
+    <div>Vânzări pe codurile creatorilor<span>ce aduce fiecare clip, în lei</span></div>
+  </div>
+  <p class="src">Surse: profilurile TikTok @lululemon, @wearfigs, @adanola, @vuoriclothing, @jaanuu, @doctorinuniforma_ro, @1zero1.ro (16.12.2026); <a href="https://datareportal.com/reports/digital-2026-romania">DataReportal, Digital 2026 Romania</a>; <a href="https://www.sec.gov/Archives/edgar/data/1846576/000162828026012291/figs-q42025xearningsreleas.htm">FIGS, rezultatele pe 2025</a>; <a href="https://ads.tiktok.com/business/en-US/blog/spark-ads-101-make-tiktoks-into-ads">TikTok, Spark Ads 101</a> (test intern, 2022); <a href="https://ads.tiktok.com/help/article/about-changes-coming-to-custom-identity">TikTok Ads Help, Custom Identity</a>; brieful 1ZERO1; 1zero1.ro.</p>
+</div></section>
+
+<footer><div class="wrap">Matei Tudor · pentru 1ZERO1 · decembrie 2026</div></footer>
+
+<script>
+// split words
+document.querySelectorAll('[data-w]').forEach(el=>{el.innerHTML=el.textContent.split(' ').map((w,i)=>`<span style="transition-delay:${i*70}ms">${w}</span>`).join(' ')});
+const fmt=(v,d)=>d?v.toFixed(d).replace('.',','):Math.round(v).toLocaleString('ro-RO');
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.c,d=+(el.dataset.d||0),s=performance.now();const f=n=>{const p=Math.min(1,(n-s)/1400),e=1-Math.pow(1-p,3);el.textContent=fmt(t*e,d);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll('[data-c]').forEach(count);if(t.id==='chart'){const mx=20500;t.querySelectorAll('[data-v]').forEach((b,i)=>setTimeout(()=>b.style.width=(b.dataset.v/mx*100)+'%',i*90))}io.unobserve(t)}),{threshold:.25});
+document.querySelectorAll('.r,.w,#chart,.stat').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),story=document.getElementById('story'),steps=story.querySelectorAll('.s'),tl=document.getElementById('tl'),fill=document.getElementById('fill');
+function onScroll(){const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-innerHeight)*100)+'%';
+ const r=story.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-innerHeight)));const i=Math.floor(p*steps.length);steps.forEach((s,j)=>{s.classList.toggle('on',j===i);if(j===i)s.querySelectorAll('[data-c]').forEach(count)});
+ const t=tl.getBoundingClientRect();fill.style.height=Math.max(0,Math.min(t.height-16,innerHeight*.6-t.top))+'px'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
