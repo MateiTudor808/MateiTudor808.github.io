@@ -29,6 +29,7 @@ h2{font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:-.035em;font-weig
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 40px}
 .hero .top{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.hero h1+.p{margin-top:24px}
 .hero .scroll{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
 .hero .scroll i{display:block;width:1px;height:36px;background:var(--ink);animation:dn 1.8s infinite}
 @keyframes dn{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -110,14 +111,26 @@ footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
 <div class="wrap">
 <header class="hero">
   <div class="top"><span>1ZERO1 × TikTok</span><span>Matei Tudor · decembrie 2026</span></div>
-  <h1 class="w" data-w>Uniforma ta, pe TikTok.</h1>
-  <div class="scroll"><i></i>Derulează</div>
+  <div><h1 class="w" data-w>The uniform, reimagined.</h1><p class="p r d2">Mai mult decât uniforme. Acum, pe TikTok.</p></div>
+  <div class="scroll"><i></i>Scroll</div>
 </header>
 </div>
 
+<!-- 0 -->
+<section><div class="wrap">
+  <div class="k r">01 · The position</div>
+  <h2 class="w" data-w>Premium nu se vinde prin reducere.</h2>
+  <p class="p r d1">Un set 1ZERO1 costă de peste două ori cât un costum medical obișnuit. Se vinde prin imagine: design fashion-forward, oameni care setează standardul și o estetică pe care vrei s-o porți.</p>
+  <div class="g3">
+    <div class="stat r"><b><span data-c="440">0</span> lei</b><span>un set 1ZERO1: bluză 210 lei + pantaloni 230 lei</span></div>
+    <div class="stat r d1"><b>~<span data-c="172">0</span> lei</b><span>un costum medical complet la un producător român de uniforme (prețul din mijloc, după reduceri)</span></div>
+    <div class="stat r d2"><b><span data-c="4.92" data-d="2">0</span>★</b><span>din 667 de recenzii pe 1zero1.ro</span></div>
+  </div>
+</div></section>
+
 <!-- 1 -->
 <section><div class="wrap">
-  <div class="k r">01 · Ce am observat</div>
+  <div class="k r">02 · The insight</div>
   <h2 class="w" data-w>Brandurile mari nu cresc din contul lor.</h2>
   <p class="p r d1">Un clip obișnuit FIGS ajunge la aproximativ 1,5% dintre urmăritorii brandului. Vânzările vin prin oamenii care poartă uniforma.</p>
   <div class="rows" id="chart">
@@ -129,21 +142,21 @@ footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
     <div class="row"><div>Jaanuu<small>20.900 urmăritori</small></div><div class="t"><b data-v="500"></b></div><div class="n">500</div></div>
     <div class="row"><div>Doctor în Uniformă<small>3.316 urmăritori</small></div><div class="t"><b data-v="337"></b></div><div class="n">337</div></div>
   </div>
-  <p class="hint">Vizualizări la un clip obișnuit (mediana ultimelor 12–15 clipuri de pe profil), citite pe 16.12.2026.</p>
+  <p class="hint">Views la un clip obișnuit (mediana ultimelor 12–15 clipuri de pe profil), citite pe 16.12.2026.</p>
 </div></section>
 
 <!-- 2 sticky -->
 <div class="story" id="story">
   <div class="pin"><div class="wrap steps" style="height:70vh">
-    <div class="s on"><div class="k">02 · 1ZERO1 azi</div><div class="big"><span data-c="348">0</span><small>%</small></div><p class="p">Un clip 1ZERO1 are de trei ori și jumătate mai multe vizualizări decât urmăritori are contul. TikTok arată deja clipurile la oameni noi.</p></div>
-    <div class="s"><div class="k">02 · 1ZERO1 azi</div><div class="big"><span data-c="885">0</span></div><p class="p">Doar atâția urmăritori. Oamenii văd clipurile, dar nu au un motiv să se aboneze: nu există o serie, un ritm sau o față.</p></div>
-    <div class="s"><div class="k">02 · 1ZERO1 azi</div><div class="big">4 aug.</div><p class="p">Data ultimului clip. De patru luni, contul tace.</p></div>
+    <div class="s on"><div class="k">03 · 1ZERO1 azi</div><div class="big"><span data-c="348">0</span><small>%</small></div><p class="p">Un clip 1ZERO1 are de trei ori și jumătate mai multe views decât urmăritori are contul. TikTok arată deja clipurile la oameni noi.</p></div>
+    <div class="s"><div class="k">03 · 1ZERO1 azi</div><div class="big"><span data-c="885">0</span></div><p class="p">Doar atâția urmăritori. Oamenii văd clipurile, dar n-au un motiv să revină: nicio serie, niciun ritm, nicio față.</p></div>
+    <div class="s"><div class="k">03 · 1ZERO1 azi</div><div class="big">4 aug.</div><p class="p">Ultimul clip. De patru luni, contul e pe pauză.</p></div>
   </div></div>
 </div>
 
 <!-- 3 -->
 <section><div class="wrap">
-  <div class="k r">03 · Publicul</div>
+  <div class="k r">04 · The audience</div>
   <h2 class="w" data-w>8,71 milioane de români pe TikTok.</h2>
   <div class="g3">
     <div class="stat r"><b><span data-c="57">0</span>%</b><span>din adulții din România pot fi atinși cu reclame TikTok</span></div>
@@ -154,9 +167,9 @@ footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
 
 <!-- 4 -->
 <section><div class="wrap">
-  <div class="k r">04 · Modelul FIGS</div>
+  <div class="k r">05 · The FIGS playbook</div>
   <h2 class="w" data-w>Medici, nu influenceri.</h2>
-  <p class="p r d1">FIGS a avut vânzări de 631 de milioane de dolari în 2025. Reclamele lor rulează de pe conturile medicilor-ambasadori, fiecare cu codul lui de reducere.</p>
+  <p class="p r d1">FIGS a avut vânzări de 631 de milioane de dolari în 2025. Reclamele lor rulează de pe conturile medicilor-ambasadori, fiecare cu codul lui.</p>
   <div class="g3">
     <div class="stat r"><b>$<span data-c="631">0</span>M</b><span>vânzări în 2025, +13,6%</span></div>
     <div class="stat r d1"><b><span data-c="2.92" data-d="2">0</span>M</b><span>clienți activi</span></div>
@@ -166,73 +179,91 @@ footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
 
 <!-- 5 -->
 <section><div class="wrap">
-  <div class="k r">05 · Ce spunem</div>
-  <h2 class="w" data-w>Cinci direcții.</h2>
+  <div class="k r">06 · Brand voice</div>
+  <h2 class="w" data-w>Șase direcții. O singură estetică.</h2>
   <div class="dirs">
-    <div class="dirx r"><div class="no">01</div><h3>Tura ta, în 1ZERO1</h3><div><q>Arăți impecabil și la ora 19:00.</q><p>Confort de-a lungul unei ture de 8–12 ore. LINEA: elastic, rezistent la șifonare.</p></div></div>
-    <div class="dirx r"><div class="no">02</div><h3>Mărimea ta, din prima</h3><div><q>Am 1,65 m și port S.</q><p>Oameni reali, cu înălțimea și mărimea scrise pe ecran. Mai puține retururi din cauza mărimii.</p></div></div>
-    <div class="dirx r"><div class="no">03</div><h3>Culoarea ta</h3><div><q>Echipa sangria sau echipa forest?</q><p>Peste 20 de nuanțe. Culoarea devine motivul de cumpărare.</p></div></div>
-    <div class="dirx r"><div class="no">04</div><h3>Făcut în Craiova</h3><div><q>De la rola de material la tura ta.</q><p>Atelierul și oamenii din spate. Ce n-are niciun brand importat.</p></div></div>
-    <div class="dirx r"><div class="no">05</div><h3>Prima uniformă</h3><div><q>Prima zi de rezidențiat.</q><p>Studenți și rezidenți: momentul în care devii medic.</p></div></div>
+    <div class="dirx r"><div class="no">01</div><h3>Fashion-forward</h3><div><q>Design care susține oameni care-i susțin pe alții.</q><p>Clipuri filmate ca o campanie de modă: lumină de studio, slow motion, prim-planuri pe țesătură. Uniforma ca piesă de design.</p></div></div>
+    <div class="dirx r"><div class="no">02</div><h3>Shift-proof</h3><div><q>07:00 sau 19:00. Același look.</q><p>Tura de 12 ore, fără compromis. Elastic în patru direcții, rezistent la șifonare.</p></div></div>
+    <div class="dirx r"><div class="no">03</div><h3>Perfect fit</h3><div><q>Am 1,65. Port S.</q><p>Oameni reali, cu înălțimea și mărimea pe ecran. Alegi din prima.</p></div></div>
+    <div class="dirx r"><div class="no">04</div><h3>Color stories</h3><div><q>Sangria season.</q><p>Fiecare culoare cu povestea ei: latte, cappuccino, forest, sangria, navy. Shop by color, direct din feed.</p></div></div>
+    <div class="dirx r"><div class="no">05</div><h3>Made in Craiova</h3><div><q>Croit aici. Purtat în toată țara.</q><p>Atelierul, mâinile, detaliile. Brand 100% românesc.</p></div></div>
+    <div class="dirx r"><div class="no">06</div><h3>Day one</h3><div><q>Prima zi de rezidențiat. Prima uniformă.</q><p>Studenții și rezidenții: generația care își alege imaginea cu atenție.</p></div></div>
   </div>
 </div></section>
 
 <!-- 6 clips -->
 <section style="padding-bottom:12vh"><div class="wrap">
-  <div class="k r">06 · Exemple de clipuri</div>
+  <div class="k r">07 · Content</div>
   <h2 class="w" data-w>Opt clipuri, gata de filmat.</h2>
   <p class="hint r">Glisează →</p>
   <div class="clips">
-    <div class="phone" style="--c:#2b2f36"><span class="tg">01 · Tura</span><div class="hk">„07:00 → 19:00.<br>Tot ca la început.”</div><ol><li>07:00 trage pantalonii</li><li>11:00 aleargă pe hol</li><li>15:00 aplecat la pat</li><li>19:00 aceeași ținută</li></ol><div class="pr">LINEA · 230 lei · creator</div></div>
-    <div class="phone" style="--c:#3d4a5c"><span class="tg">02 · Tura</span><div class="hk">„Câte lucruri încap în 4 buzunare?”</div><ol><li>pix, foarfecă</li><li>telefon, carnețel</li><li>contor pe ecran: 1… 9</li></ol><div class="pr">LINEA · 4 buzunare · serie</div></div>
-    <div class="phone" style="--c:#6b6f76"><span class="tg">03 · Mărimea</span><div class="hk">„Am 1,65 și port S.”</div><ol><li>trei înălțimi, același model</li><li>1,58 · XS</li><li>1,65 · S</li><li>1,74 · M</li></ol><div class="pr">Oameni reali · niciodată AI</div></div>
-    <div class="phone" style="--c:#8c1d40"><span class="tg">04 · Culoarea</span><div class="hk">„Echipa sangria sau echipa forest?”</div><ol><li>ecran împărțit</li><li>două colege, câte o culoare</li><li>„Votează în comentarii”</li></ol><div class="pr">ANORA / OPAL · 210 lei</div></div>
-    <div class="phone" style="--c:#5b2a4a"><span class="tg">05 · Culoarea</span><div class="hk">„Aceeași bluză, trei ținute.”</div><ol><li>cordon în față</li><li>în lateral</li><li>la spate</li></ol><div class="pr">CELESTE · 210 lei</div></div>
-    <div class="phone" style="--c:#a08670"><span class="tg">06 · Craiova</span><div class="hk">„De la rola de material la tura ta.”</div><ol><li>foarfeca, sunet clar</li><li>croit, cusut, călcat</li><li>uniforma pe un medic</li></ol><div class="pr">Filmare în atelier</div></div>
-    <div class="phone" style="--c:#2f4f3a"><span class="tg">07 · Prima zi</span><div class="hk">„Prima zi de rezidențiat. Prima uniformă.”</div><ol><li>cutia 1ZERO1 pe pat</li><li>proba în oglindă</li><li>ușa spitalului</li></ol><div class="pr">Set complet · Student Club</div></div>
-    <div class="phone" style="--c:#14181f"><span class="tg">08 · AI</span><div class="hk">„Aceeași uniformă, 6 culori.”</div><ol><li>un cadru real</li><li>culoarea se schimbă pe ritm</li><li>verificată cu produsul</li></ol><div class="pr">Fără ședință foto · etichetat AI</div></div>
+    <div class="phone" style="--c:#14181f"><span class="tg">01 · Fashion-forward</span><div class="hk">„Not just scrubs.”</div><ol><li>studio, fundal neutru</li><li>slow motion: țesătura în mișcare</li><li>prim-plan pe cusături</li><li>logo, liniște</li></ol><div class="pr">Colecția nouă · filmare 1ZERO1</div></div>
+    <div class="phone" style="--c:#2b2f36"><span class="tg">02 · Shift-proof</span><div class="hk">„07:00 → 19:00.<br>Același look.”</div><ol><li>07:00 ținuta nouă</li><li>11:00 pe hol, în mișcare</li><li>15:00 aplecat la pat</li><li>19:00 la fel ca dimineața</li></ol><div class="pr">LINEA · 230 lei · creator</div></div>
+    <div class="phone" style="--c:#3d4a5c"><span class="tg">03 · Shift-proof</span><div class="hk">„What’s in my pockets: tura de noapte.”</div><ol><li>4 buzunare, golite pe rând</li><li>contor pe ecran: 1… 9</li><li>serie, câte un creator</li></ol><div class="pr">LINEA · 4 buzunare</div></div>
+    <div class="phone" style="--c:#6b6f76"><span class="tg">04 · Perfect fit</span><div class="hk">„Am 1,65. Port S.”</div><ol><li>trei înălțimi, același model</li><li>1,58 · XS</li><li>1,65 · S</li><li>1,74 · M</li></ol><div class="pr">Oameni reali · niciodată AI</div></div>
+    <div class="phone" style="--c:#8c1d40"><span class="tg">05 · Color stories</span><div class="hk">„Sangria sau forest?”</div><ol><li>ecran împărțit</li><li>două colege, câte o culoare</li><li>„Votează în comentarii”</li></ol><div class="pr">ANORA / OPAL · 210 lei</div></div>
+    <div class="phone" style="--c:#5b2a4a"><span class="tg">06 · Color stories</span><div class="hk">„O bluză. Trei look-uri.”</div><ol><li>cordon în față</li><li>în lateral</li><li>la spate</li></ol><div class="pr">CELESTE · 210 lei</div></div>
+    <div class="phone" style="--c:#a08670"><span class="tg">07 · Made in Craiova</span><div class="hk">„Croit aici.”</div><ol><li>foarfeca, sunet clar</li><li>croit, cusut, călcat</li><li>uniforma pe un medic</li></ol><div class="pr">Filmare în atelier</div></div>
+    <div class="phone" style="--c:#2f4f3a"><span class="tg">08 · Day one</span><div class="hk">„Prima zi de rezidențiat. Prima uniformă.”</div><ol><li>cutia 1ZERO1 pe pat</li><li>proba în oglindă</li><li>ușa spitalului</li></ol><div class="pr">Set complet · Student Club</div></div>
   </div>
 </div></section>
 
-<!-- 7 -->
+<!-- 7 expansion -->
 <section><div class="wrap">
-  <div class="k r">07 · Cum lucrăm</div>
-  <h2 class="w" data-w>Două conturi. Cinci oameni.</h2>
+  <div class="k r">08 · Expansion</div>
+  <h2 class="w" data-w>Din Craiova, în toată țara.</h2>
+  <p class="p r d1">Cei 5 creatori din brief sunt începutul. Pasul următor: câte o față 1ZERO1 în fiecare mare centru universitar de medicină, cu Student Club în fiecare.</p>
+  <div class="kp r cities">
+    <div>București<span>UMF „Carol Davila”</span></div>
+    <div>Cluj-Napoca<span>UMF „Iuliu Hațieganu”</span></div>
+    <div>Iași<span>UMF „Grigore T. Popa”</span></div>
+    <div>Timișoara<span>UMF „Victor Babeș”</span></div>
+    <div>Târgu Mureș<span>UMFST „George Emil Palade”</span></div>
+    <div>Craiova<span>UMF Craiova · acasă</span></div>
+  </div>
+  <p class="hint r">Și dincolo de medicină: beauty și ospitalitate, unde 1ZERO1 are deja clienți.</p>
+</div></section>
+
+<!-- 8 -->
+<section><div class="wrap">
+  <div class="k r">09 · Setup</div>
+  <h2 class="w" data-w>Două conturi. O singură estetică.</h2>
   <div class="acc r">
-    <div><b>@1zero1.ro · existent</b><h3>Reclame</h3><p>Reclamele plătite din TikTok Ads Manager. Din ianuarie 2026, orice campanie trebuie legată de un cont.</p></div>
-    <div><b>Cont nou</b><h3>Organic</h3><p>Serii, creatori, culise. Nicio reclamă, ca să crească curat.</p></div>
+    <div><b>@1zero1.ro · existent</b><h3>Ads</h3><p>Reclamele plătite din TikTok Ads Manager. Din ianuarie 2026, orice campanie trebuie legată de un cont.</p></div>
+    <div><b>Cont nou</b><h3>Organic</h3><p>Serii, creatori, behind the scenes. Nicio reclamă, ca să crească curat.</p></div>
   </div>
   <div class="g3">
     <div class="stat r"><b>5</b><span>creatori din lumea medicală până la 15 februarie, fiecare cu codul lui</span></div>
-    <div class="stat r d1"><b>1</b><span>zi de filmare 1ZERO1, cam 15 clipuri: model, videograf, locație, editor</span></div>
+    <div class="stat r d1"><b>1</b><span>zi de shooting 1ZERO1, cam 15 clipuri: model, videograf, locație, editor</span></div>
     <div class="stat r d2"><b>3</b><span>clipuri pe săptămână pe contul organic</span></div>
   </div>
 </div></section>
 
-<!-- 8 timeline -->
+<!-- 9 timeline -->
 <section><div class="wrap">
-  <div class="k r">08 · Calendar</div>
-  <h2 class="w" data-w>Primele patru luni.</h2>
+  <div class="k r">10 · Roadmap</div>
+  <h2 class="w" data-w>Primele luni.</h2>
   <div class="tl" id="tl"><div class="fill" id="fill"></div>
-    <div class="it r"><div class="m">Decembrie</div><h4>Pregătire</h4><p>Contul nou, lista de creatori, fraza de final.</p></div>
+    <div class="it r"><div class="m">Decembrie</div><h4>Pregătire</h4><p>Contul nou, lista de creatori, estetica fixată.</p></div>
     <div class="it r"><div class="m">Ianuarie</div><h4>Primele 12 clipuri</h4><p>3 pe săptămână. Contractele cu creatorii.</p></div>
-    <div class="it r"><div class="m">Până la 15 februarie</div><h4>5 creatori și filmarea</h4><p>Cerința din brief, îndeplinită.</p></div>
+    <div class="it r"><div class="m">Până la 15 februarie</div><h4>5 creatori și shootingul</h4><p>Cerința din brief, îndeplinită.</p></div>
     <div class="it r"><div class="m">Martie</div><h4>30+ clipuri</h4><p>Alegem cele 5 care au mers cel mai bine.</p></div>
-    <div class="it r"><div class="m">Aprilie</div><h4>Reclame</h4><p>Clipurile câștigătoare devin Spark Ads.</p></div>
+    <div class="it r"><div class="m">Aprilie</div><h4>Ads</h4><p>Clipurile câștigătoare devin Spark Ads.</p></div>
+    <div class="it r"><div class="m">Apoi</div><h4>Toată țara</h4><p>Câte un ambasador în fiecare centru universitar de medicină.</p></div>
   </div>
 </div></section>
 
-<!-- 9 -->
+<!-- 10 -->
 <section><div class="wrap">
-  <div class="k r">09 · Ce măsurăm</div>
-  <h2 class="w" data-w>Bani, nu doar vizualizări.</h2>
+  <div class="k r">11 · KPI</div>
+  <h2 class="w" data-w>Vânzări, nu doar views.</h2>
   <div class="kp r">
     <div>Cât din clip se vede<span>dacă începutul ține omul în fața ecranului</span></div>
     <div>Salvări și distribuiri<span>oamenii vor să revină sau să-l arate unui coleg</span></div>
     <div>Vizite pe site<span>de la „am văzut” la „vreau”</span></div>
     <div>Vânzări pe codurile creatorilor<span>ce aduce fiecare clip, în lei</span></div>
   </div>
-  <p class="src">Surse: profilurile TikTok @lululemon, @wearfigs, @adanola, @vuoriclothing, @jaanuu, @doctorinuniforma_ro, @1zero1.ro (16.12.2026); <a href="https://datareportal.com/reports/digital-2026-romania">DataReportal, Digital 2026 Romania</a>; <a href="https://www.sec.gov/Archives/edgar/data/1846576/000162828026012291/figs-q42025xearningsreleas.htm">FIGS, rezultatele pe 2025</a>; <a href="https://ads.tiktok.com/business/en-US/blog/spark-ads-101-make-tiktoks-into-ads">TikTok, Spark Ads 101</a> (test intern, 2022); <a href="https://ads.tiktok.com/help/article/about-changes-coming-to-custom-identity">TikTok Ads Help, Custom Identity</a>; brieful 1ZERO1; 1zero1.ro.</p>
+  <p class="src">Surse: profilurile TikTok @lululemon, @wearfigs, @adanola, @vuoriclothing, @jaanuu, @doctorinuniforma_ro, @1zero1.ro (16.12.2026); prețurile de pe 1zero1.ro și drinuniforma.ro/costume-medicale (16.12.2026); <a href="https://datareportal.com/reports/digital-2026-romania">DataReportal, Digital 2026 Romania</a>; <a href="https://www.sec.gov/Archives/edgar/data/1846576/000162828026012291/figs-q42025xearningsreleas.htm">FIGS, rezultatele pe 2025</a>; <a href="https://ads.tiktok.com/business/en-US/blog/spark-ads-101-make-tiktoks-into-ads">TikTok, Spark Ads 101</a> (test intern, 2022); <a href="https://ads.tiktok.com/help/article/about-changes-coming-to-custom-identity">TikTok Ads Help, Custom Identity</a>; brieful 1ZERO1.</p>
 </div></section>
 
 <footer><div class="wrap">Matei Tudor · pentru 1ZERO1 · decembrie 2026</div></footer>
