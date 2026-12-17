@@ -4,22 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>1ZERO1 · Wear your confidence</title>
+<title>1ZERO1 · TikTok · Direcția</title>
 <style>
-:root{--ink:#0b0b0c;--mute:#8a8a8e;--line:#e9e9ec;--bg:#fff;--acc:#8c1d40}
+:root{--ink:#0b0b0c;--mute:#8a8a8e;--line:#e9e9ec;--bg:#fff;--acc:#8c1d40;--txt:#3a3a3e}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.5}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
 a{color:inherit}
 .bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:20}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
-section{padding:22vh 0}
+section{padding:18vh 0}
 .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:28px}
-h1{font-size:clamp(52px,11vw,148px);line-height:.92;letter-spacing:-.045em;font-weight:600}
-h2{font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:-.035em;font-weight:600;max-width:14ch}
-.p{font-size:clamp(17px,1.9vw,21px);color:#3a3a3e;max-width:36ch;margin-top:28px}
-.src{font-size:12px;color:var(--mute);margin-top:56px;max-width:70ch}
-.src a{color:var(--mute)}
+h1{font-size:clamp(48px,10vw,132px);line-height:.94;letter-spacing:-.045em;font-weight:600;max-width:12ch}
+h2{font-size:clamp(32px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:600;max-width:17ch}
+.p{font-size:clamp(17px,1.9vw,21px);color:var(--txt);max-width:40ch;margin-top:28px}
+.p+.p{margin-top:16px}
+.note{font-size:13px;color:var(--mute);margin-top:18px;max-width:62ch}
+.src{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.src li{margin:0 0 10px 18px}
+.src a{color:var(--mute);word-break:break-word}
 /* reveal */
 .r{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
 .r.in{opacity:1;transform:none}
@@ -28,79 +31,85 @@ h2{font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:-.035em;font-weig
 .w.in span{opacity:1;transform:none}
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 40px}
-.hero .top{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
-.hero h1+.p{margin-top:24px}
+.hero .top{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--mute)}
 .hero .scroll{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
 .hero .scroll i{display:block;width:1px;height:36px;background:var(--ink);animation:dn 1.8s infinite}
 @keyframes dn{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-/* big number */
-.big{font-size:clamp(90px,22vw,300px);font-weight:600;letter-spacing:-.06em;line-height:.85;font-variant-numeric:tabular-nums}
-.big small{font-size:.32em;letter-spacing:-.02em}
-/* sticky story */
-.story{height:300vh;position:relative}
-.story .pin{position:sticky;top:0;height:100svh;display:flex;align-items:center}
-.story .steps{position:relative;width:100%}
-.story .s{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transition:opacity .6s}
-.story .s.on{opacity:1}
-/* table-chart */
-.rows{margin-top:64px;border-top:1px solid var(--ink)}
-.row{display:grid;grid-template-columns:180px 1fr 120px;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
-.row .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+/* lines */
+.lines{margin-top:56px;border-top:1px solid var(--ink)}
+.lines div{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.lines q{font-size:clamp(22px,3vw,34px);font-weight:600;letter-spacing:-.025em;quotes:"„" "”"}
+.lines span{color:var(--mute);font-size:14px;text-align:right;max-width:30ch}
+/* list */
+.kp{margin-top:56px;border-top:1px solid var(--ink)}
+.kp div{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--line);font-size:18px}
+.kp span{color:var(--mute);font-size:15px;text-align:right;max-width:46ch}
+/* findings */
+.fds{margin-top:64px;border-top:1px solid var(--ink)}
+.fd{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;padding:44px 0;border-bottom:1px solid var(--line);align-items:start}
+.fd .n{font-size:clamp(40px,6vw,68px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.fd .n small{font-size:.42em;letter-spacing:-.01em}
+.fd .u{display:block;color:var(--mute);font-size:14px;margin-top:10px}
+.fd h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.025em;font-weight:600;line-height:1.15}
+.fd p{color:#55555a;margin-top:10px;max-width:56ch}
+/* chart */
+.rows{margin-top:32px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:180px minmax(0,1fr) 60px;align-items:center;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
 .row .t{height:2px;background:var(--line);position:relative}
 .row .t b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ink);transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
-.row.me{font-weight:600}.row.me .t b{background:var(--acc)}.row.me .n{color:var(--acc)}
+.row.me{font-weight:600}.row.me .t b{background:var(--acc)}.row.me .v{color:var(--acc)}
 .row small{display:block;color:var(--mute);font-size:12px;font-weight:400}
-/* grid stats */
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px}
-.stat b{display:block;font-size:clamp(40px,6vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.stat>span{display:block;color:var(--mute);font-size:14px;margin-top:12px;max-width:24ch}
-/* directions */
-.dirs{margin-top:72px}
-.dirx{display:grid;grid-template-columns:80px 1fr 1fr;gap:32px;padding:40px 0;border-top:1px solid var(--line);align-items:baseline}
-.dirx .no{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
-.dirx h3{font-size:clamp(26px,3.4vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.05}
-.dirx q{display:block;font-size:18px;margin-bottom:10px;quotes:"„" "”"}
-.dirx p{color:#55555a;font-size:15px}
-/* clips */
-.clips{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:72px 28px 28px;margin:0 -28px;scrollbar-width:none}
-.clips::-webkit-scrollbar{display:none}
-.phone{flex:0 0 300px;scroll-snap-align:center;aspect-ratio:9/16;border-radius:34px;background:var(--c,#111);color:#fff;padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.phone:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.45));pointer-events:none}
-.phone *{position:relative;z-index:1}
-.phone .tg{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
-.phone .hk{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
-.phone ol{list-style:none;font-size:13px;opacity:.9;border-left:1px solid rgba(255,255,255,.4);padding-left:12px}
-.phone ol li{margin-bottom:6px}
-.phone .pr{font-size:12px;opacity:.75;border-top:1px solid rgba(255,255,255,.3);padding-top:10px}
-.hint{font-size:13px;color:var(--mute);margin-top:8px}
-/* two accounts */
-.acc{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:72px;border:1px solid var(--line)}
-.acc div{background:#fff;padding:40px}
-.acc b{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:18px}
+/* accounts */
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:64px;border:1px solid var(--line)}
+.acc>div{background:#fff;padding:40px}
+.acc b{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:18px}
 .acc h3{font-size:30px;letter-spacing:-.03em;font-weight:600;margin-bottom:10px}
 .acc p{color:#55555a}
+/* clip cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.card{background:#fff;padding:36px 32px;display:flex;flex-direction:column;gap:22px;min-width:0} .cards .card:last-child:nth-child(odd){grid-column:1/-1}
+.card .ct{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.card .ct em{font-style:normal;color:var(--acc)}
+.card h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.03em;font-weight:600;line-height:1.08}
+.card .nums{display:flex;flex-wrap:wrap;gap:22px;padding:18px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.card .nums div{max-width:16ch}
+.card .nums div b{display:block;font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.card .nums div span{display:block;font-size:12px;color:var(--mute);margin-top:6px}
+.card dl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px 18px;font-size:15px}
+.card dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.card dd{color:#3f3f44}
+.card dd a{color:var(--ink);text-underline-offset:3px}
+.card q{quotes:"„" "”"}
+/* stats */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px}
+.stat b{display:block;font-size:clamp(40px,6vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stat>span{display:block;color:var(--mute);font-size:14px;margin-top:12px;max-width:26ch}
 /* timeline */
-.tl{position:relative;margin-top:72px;padding-left:40px}
+.tl{position:relative;margin-top:64px;padding-left:40px}
 .tl:before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--line)}
 .tl .fill{position:absolute;left:6px;top:8px;width:1px;background:var(--ink);height:0}
-.tl .it{position:relative;padding:0 0 48px}
+.tl .it{position:relative;padding:0 0 44px}
 .tl .it:before{content:"";position:absolute;left:-39px;top:9px;width:11px;height:11px;border-radius:50%;background:#fff;border:1px solid var(--ink)}
 .tl .m{font-size:13px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
 .tl h4{font-size:24px;letter-spacing:-.02em;font-weight:600;margin:6px 0}
-.tl p{color:#55555a;max-width:52ch}
-/* list */
-.kp{margin-top:56px;border-top:1px solid var(--ink)}
-.kp div{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);font-size:18px}
-.kp span{color:var(--mute);font-size:15px;text-align:right;max-width:44ch}
-footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
+.tl p{color:#55555a;max-width:54ch}
+footer{padding:100px 0 60px;font-size:13px;color:var(--mute)}
+@media(max-width:820px){
+ .cards{grid-template-columns:1fr}
+ .fd{grid-template-columns:minmax(0,1fr);gap:14px;padding:36px 0}
+}
 @media(max-width:720px){
- section{padding:16vh 0}
- .row{grid-template-columns:110px 1fr 70px;gap:12px;font-size:14px}
- .g3{grid-template-columns:1fr;gap:40px}
- .dirx{grid-template-columns:1fr;gap:10px;padding:32px 0}
+ section{padding:13vh 0}
+ .row{grid-template-columns:118px minmax(0,1fr) 44px;gap:12px;font-size:14px}
+ .g3{grid-template-columns:1fr;gap:36px}
  .acc{grid-template-columns:1fr}
- .phone{flex-basis:78vw}
- .kp div{flex-direction:column;gap:4px}.kp span{text-align:left}
+ .acc>div{padding:28px 22px}
+ .card{padding:28px 22px}
+ .card dl{grid-template-columns:minmax(0,1fr);gap:4px}
+ .card dd{margin-bottom:12px}
+ .kp div,.lines div{flex-direction:column;gap:4px}
+ .kp span,.lines span{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){.r,.w span{opacity:1;transform:none;transition:none}.row .t b{transition:none}}
 </style>
@@ -110,190 +119,294 @@ footer{padding:120px 0 60px;font-size:13px;color:var(--mute)}
 
 <div class="wrap">
 <header class="hero">
-  <div class="top"><span>1ZERO1 × TikTok</span><span>Matei Tudor · decembrie 2026</span></div>
-  <div><h1 class="w" data-w>Confidence looks good on you.</h1><p class="p r d2">1ZERO1 pe TikTok. Mai mult decât uniforme.</p></div>
-  <div class="scroll"><i></i>Scroll</div>
+  <div class="top"><span>1ZERO1 · TikTok</span><span>Matei Tudor · decembrie 2026</span></div>
+  <div>
+    <h1 class="w" data-w>Uniforma care arată cine ești.</h1>
+    <p class="p r d2">Direcția pe TikTok: 1ZERO1 se vinde prin statutul pe care îl arată, nu prin reducere. Pornim de la formatele care au funcționat deja în segmentul uniformelor medicale premium.</p>
+  </div>
+  <div class="scroll"><i></i>Derulează</div>
 </header>
 </div>
 
-<!-- 0 -->
+<!-- 01 direcția -->
 <section><div class="wrap">
-  <div class="k r">01 · The position</div>
-  <h2 class="w" data-w>Premium nu se vinde prin reducere.</h2>
-  <p class="p r d1">Un set 1ZERO1 costă de peste două ori cât un costum medical obișnuit. Se vinde prin imagine: design fashion-forward, oameni care setează standardul și o estetică pe care vrei s-o porți.</p>
-  <div class="g3">
-    <div class="stat r"><b><span data-c="440">0</span> lei</b><span>un set 1ZERO1: bluză 210 lei + pantaloni 230 lei</span></div>
-    <div class="stat r d1"><b>~<span data-c="172">0</span> lei</b><span>un costum medical complet la un producător român de uniforme (prețul din mijloc, după reduceri)</span></div>
-    <div class="stat r d2"><b><span data-c="4.92" data-d="2">0</span>★</b><span>din 667 de recenzii pe 1zero1.ro</span></div>
+  <div class="k r">01 · Direcția</div>
+  <h2 class="w" data-w>Nu vindem o uniformă. Vindem ce spune ea despre om.</h2>
+  <p class="p r d1">Un set 1ZERO1, bluză și pantaloni, costă în jur de 440 de lei. Cine îl alege plătește pentru imaginea unui profesionist care și-a câștigat locul. Pe TikTok vindem exact asta: statutul. Produsul e dovada.</p>
+  <p class="p r d2">Mesajul de pe site, „Wear your confidence”, merge deja în această direcție și rămâne al vostru. Propunem linii noi pentru TikTok, pe aceeași idee:</p>
+  <div class="lines r">
+    <div><q>Dressed for the title.</q><span>finalul clipurilor de brand</span></div>
+    <div><q>Made for the ones who made it.</q><span>pentru rezidenții și medicii noi</span></div>
+    <div><q>Ai muncit pentru asta. Se vede.</q><span>text pe ecran, în română</span></div>
   </div>
+  <p class="note r">Înainte de folosire, verificăm disponibilitatea liniilor la OSIM și EUIPO.</p>
 </div></section>
 
-<!-- 1 -->
+<!-- 02 ce am analizat -->
 <section><div class="wrap">
-  <div class="k r">02 · The insight</div>
-  <h2 class="w" data-w>Brandurile mari nu cresc din contul lor.</h2>
-  <p class="p r d1">Un clip obișnuit FIGS ajunge la aproximativ 1,5% dintre urmăritorii brandului. Vânzările vin prin oamenii care poartă uniforma.</p>
-  <div class="rows" id="chart">
-    <div class="row"><div>lululemon<small>1,6 mil. urmăritori</small></div><div class="t"><b data-v="20500"></b></div><div class="n">20.500</div></div>
-    <div class="row"><div>FIGS<small>524.900 urmăritori</small></div><div class="t"><b data-v="8000"></b></div><div class="n">8.000</div></div>
-    <div class="row"><div>Adanola<small>178.400 urmăritori</small></div><div class="t"><b data-v="6700"></b></div><div class="n">6.700</div></div>
-    <div class="row"><div>Vuori<small>666.300 urmăritori</small></div><div class="t"><b data-v="4600"></b></div><div class="n">4.600</div></div>
-    <div class="row me"><div>1ZERO1<small>885 urmăritori</small></div><div class="t"><b data-v="3078"></b></div><div class="n">3.078</div></div>
-    <div class="row"><div>Jaanuu<small>20.900 urmăritori</small></div><div class="t"><b data-v="500"></b></div><div class="n">500</div></div>
-    <div class="row"><div>Doctor în Uniformă<small>3.316 urmăritori</small></div><div class="t"><b data-v="337"></b></div><div class="n">337</div></div>
-  </div>
-  <p class="hint">Views la un clip obișnuit (mediana ultimelor 12–15 clipuri de pe profil), citite pe 16.12.2026.</p>
-</div></section>
-
-<!-- 2 sticky -->
-<div class="story" id="story">
-  <div class="pin"><div class="wrap steps" style="height:70vh">
-    <div class="s on"><div class="k">03 · 1ZERO1 azi</div><div class="big"><span data-c="348">0</span><small>%</small></div><p class="p">Un clip 1ZERO1 are de trei ori și jumătate mai multe views decât urmăritori are contul. TikTok arată deja clipurile la oameni noi.</p></div>
-    <div class="s"><div class="k">03 · 1ZERO1 azi</div><div class="big"><span data-c="885">0</span></div><p class="p">Doar atâția urmăritori. Oamenii văd clipurile, dar n-au un motiv să revină: nicio serie, niciun ritm, niciun ambasador.</p></div>
-    <div class="s"><div class="k">03 · 1ZERO1 azi</div><div class="big">4 aug.</div><p class="p">Ultimul clip. De patru luni, contul e pe pauză.</p></div>
-  </div></div>
-</div>
-
-<!-- 3 -->
-<section><div class="wrap">
-  <div class="k r">04 · The audience</div>
-  <h2 class="w" data-w>8,71 milioane de români pe TikTok.</h2>
-  <div class="g3">
-    <div class="stat r"><b><span data-c="57">0</span>%</b><span>din adulții din România pot fi atinși cu reclame TikTok</span></div>
-    <div class="stat r d1"><b><span data-c="58.3" data-d="1">0</span>%</b><span>din acest public sunt femei</span></div>
-    <div class="stat r d2"><b>+<span data-c="7.5" data-d="1">0</span>%</b><span>creștere într-un singur an</span></div>
-  </div>
-</div></section>
-
-<!-- 4 -->
-<section><div class="wrap">
-  <div class="k r">05 · The FIGS playbook</div>
-  <h2 class="w" data-w>Medici, nu influenceri.</h2>
-  <p class="p r d1">FIGS a avut vânzări de 631 de milioane de dolari în 2025. Reclamele lor rulează de pe conturile medicilor-ambasadori, fiecare cu codul lui.</p>
-  <div class="g3">
-    <div class="stat r"><b>$<span data-c="631">0</span>M</b><span>vânzări în 2025, +13,6%</span></div>
-    <div class="stat r d1"><b><span data-c="2.92" data-d="2">0</span>M</b><span>clienți activi</span></div>
-    <div class="stat r d2"><b>+<span data-c="134">0</span>%</b><span>vizionări complete la Spark Ads față de reclamele obișnuite (test TikTok)</span></div>
-  </div>
-</div></section>
-
-<!-- 5 -->
-<section><div class="wrap">
-  <div class="k r">06 · Brand voice</div>
-  <h2 class="w" data-w>Șase direcții. Un singur mesaj.</h2>
-  <div class="dirs">
-    <div class="dirx r"><div class="no">01</div><h3>Fashion-forward</h3><div><q>Confidence looks good on you.</q><p>Clipuri filmate ca o campanie de modă: lumină de studio, slow motion, prim-planuri pe țesătură. Uniforma ca piesă de design.</p></div></div>
-    <div class="dirx r"><div class="no">02</div><h3>Shift-proof</h3><div><q>07:00 sau 19:00. Același look.</q><p>Tura de 12 ore, fără compromis. Elastic în patru direcții, rezistent la șifonare.</p></div></div>
-    <div class="dirx r"><div class="no">03</div><h3>Perfect fit</h3><div><q>Am 1,65. Port S.</q><p>Oameni reali, cu înălțimea și mărimea pe ecran. Alegi din prima.</p></div></div>
-    <div class="dirx r"><div class="no">04</div><h3>Color stories</h3><div><q>Sangria season.</q><p>Fiecare culoare cu povestea ei: latte, cappuccino, forest, sangria, navy. Shop by color, direct din feed.</p></div></div>
-    <div class="dirx r"><div class="no">05</div><h3>Made in Craiova</h3><div><q>Croit aici. Purtat în toată țara.</q><p>Atelierul, mâinile, detaliile, fără fețe. Brand 100% românesc.</p></div></div>
-    <div class="dirx r"><div class="no">06</div><h3>Day one</h3><div><q>Prima zi de rezidențiat. Prima uniformă.</q><p>Studenții și rezidenții: generația care își alege imaginea cu atenție.</p></div></div>
-  </div>
-</div></section>
-
-<!-- codes -->
-<section><div class="wrap">
-  <div class="k r">07 · The codes</div>
-  <h2 class="w" data-w>Wear your confidence.</h2>
-  <p class="p r d1">Mesajul pe care 1ZERO1 îl are deja pe site, dus pe TikTok cu regulile unei case de modă.</p>
+  <div class="k r">02 · Ce am analizat</div>
+  <h2 class="w" data-w>Am pornit de la ce vinde deja.</h2>
+  <p class="p r d1">Segmentul: uniformele medicale premium. Pe 17 decembrie 2026 am citit conturile de TikTok ale brandurilor de referință și clasamentul oficial al reclamelor TikTok.</p>
   <div class="kp r">
-    <div>Fără reduceri pe contul brandului<span>prețul nu se explică, se merită</span></div>
-    <div>Mai puțin text, mai multă imagine<span>un singur rând pe ecran, nu zece</span></div>
-    <div>Ritm lent, sunet curat, lumină caldă<span>filmat ca o campanie, nu ca o reclamă</span></div>
-    <div>O paletă recognoscibilă<span>latte, cappuccino, sangria, navy, forest</span></div>
-    <div>Oameni reali, privirea sigură<span>medicii sunt modelele</span></div>
-    <div>Același final, mereu<span>„Wear your confidence.”</span></div>
+    <div>FIGS · SUA<span>525.100 de urmăritori · liderul segmentului, vinde și în România</span></div>
+    <div>Mandala · SUA<span>72.900 de urmăritori · premium, cu ambasadori</span></div>
+    <div>Jaanuu · SUA<span>20.900 de urmăritori · uniforme medicale de lux</span></div>
+    <div>Dapsis · România<span>13.800 de urmăritori · cel mai mare brand românesc de uniforme pe TikTok</span></div>
+    <div>Doctor în Uniformă · Craiova<span>3.316 urmăritori</span></div>
+    <div>1ZERO1 · Craiova<span>885 de urmăritori</span></div>
+    <div>TikTok Creative Center · Top Ads<span>reclamele cu cele mai bune rezultate, căutate pentru uniforme medicale, SUA, ultimele 180 de zile</span></div>
   </div>
+  <p class="note r">Vizualizările și aprecierile sunt cele afișate public de TikTok la data citirii. Unde o cifră vine de la o firmă de analiză sau dintr-o declarație a unui brand, scrie lângă ea.</p>
 </div></section>
 
-<!-- 6 clips -->
-<section style="padding-bottom:12vh"><div class="wrap">
-  <div class="k r">08 · Content</div>
-  <h2 class="w" data-w>Opt clipuri, gata de filmat.</h2>
-  <p class="hint r">Glisează →</p>
-  <div class="clips">
-    <div class="phone" style="--c:#14181f"><span class="tg">01 · Fashion-forward</span><div class="hk">„Wear your confidence.”</div><ol><li>studio, fundal neutru</li><li>slow motion: țesătura în mișcare</li><li>prim-plan pe cusături</li><li>privire în cameră, logo, liniște</li></ol><div class="pr">Colecția nouă · filmare 1ZERO1</div></div>
-    <div class="phone" style="--c:#2b2f36"><span class="tg">02 · Shift-proof</span><div class="hk">„07:00 → 19:00.<br>Același look.”</div><ol><li>07:00 ținuta nouă</li><li>11:00 pe hol, în mișcare</li><li>15:00 aplecat la pat</li><li>19:00 la fel ca dimineața</li></ol><div class="pr">LINEA · 230 lei · creator</div></div>
-    <div class="phone" style="--c:#3d4a5c"><span class="tg">03 · Shift-proof</span><div class="hk">„What’s in my pockets: tura de noapte.”</div><ol><li>4 buzunare, golite pe rând</li><li>contor pe ecran: 1… 9</li><li>serie, câte un creator</li></ol><div class="pr">LINEA · 4 buzunare</div></div>
-    <div class="phone" style="--c:#6b6f76"><span class="tg">04 · Perfect fit</span><div class="hk">„Am 1,65. Port S.”</div><ol><li>trei înălțimi, același model</li><li>1,58 · XS</li><li>1,65 · S</li><li>1,74 · M</li></ol><div class="pr">Oameni reali · niciodată AI</div></div>
-    <div class="phone" style="--c:#8c1d40"><span class="tg">05 · Color stories</span><div class="hk">„Sangria sau forest?”</div><ol><li>ecran împărțit</li><li>două colege, câte o culoare</li><li>„Votează în comentarii”</li></ol><div class="pr">ANORA / OPAL · 210 lei</div></div>
-    <div class="phone" style="--c:#5b2a4a"><span class="tg">06 · Color stories</span><div class="hk">„O bluză. Trei look-uri.”</div><ol><li>cordon în față</li><li>în lateral</li><li>la spate</li></ol><div class="pr">CELESTE · 210 lei</div></div>
-    <div class="phone" style="--c:#a08670"><span class="tg">07 · Made in Craiova</span><div class="hk">„Croit aici.”</div><ol><li>foarfeca, sunet clar</li><li>croit, cusut, călcat</li><li>uniforma pe un medic</li></ol><div class="pr">Filmare în atelier</div></div>
-    <div class="phone" style="--c:#2f4f3a"><span class="tg">08 · Day one</span><div class="hk">„Prima zi de rezidențiat. Prima uniformă.”</div><ol><li>cutia 1ZERO1 pe pat</li><li>proba în oglindă</li><li>ușa spitalului</li></ol><div class="pr">Set complet · Student Club</div></div>
-  </div>
-</div></section>
-
-<!-- 7 expansion -->
+<!-- 03 ce am găsit -->
 <section><div class="wrap">
-  <div class="k r">09 · Expansion</div>
-  <h2 class="w" data-w>Din Craiova, în toată țara.</h2>
-  <p class="p r d1">Cei 5 creatori din brief sunt începutul. Pasul următor: câte o față 1ZERO1 în fiecare mare centru universitar de medicină, cu Student Club în fiecare.</p>
-  <div class="kp r cities">
-    <div>București<span>UMF „Carol Davila”</span></div>
-    <div>Cluj-Napoca<span>UMF „Iuliu Hațieganu”</span></div>
-    <div>Iași<span>UMF „Grigore T. Popa”</span></div>
-    <div>Timișoara<span>UMF „Victor Babeș”</span></div>
-    <div>Târgu Mureș<span>UMFST „George Emil Palade”</span></div>
-    <div>Craiova<span>UMF Craiova · acasă</span></div>
+  <div class="k r">03 · Ce am găsit</div>
+  <h2 class="w" data-w>Șase lucruri care schimbă felul în care lucrăm.</h2>
+  <div class="fds">
+    <div class="fd r">
+      <div><div class="n"><span data-c="22.9" data-d="1">22,9</span><small> mil.</small></div><span class="u">vizualizări, cel mai văzut clip FIGS</span></div>
+      <div><h3>Statutul vinde mai mult decât produsul.</h3><p>Clipul de top FIGS nu arată o uniformă, ci femeile din medicină: 3 mil. de aprecieri, 90 de secunde. La Mandala, cel mai văzut clip e o ambasadoare cu un singur mesaj: salvezi vieți și arăți bine făcând asta (3,2 mil.). La Jaanuu, ziua în care devii rezident. Uniforma e dovada, nu subiectul.</p></div>
+    </div>
+    <div class="fd r">
+      <div><div class="n"><span data-c="0.09" data-d="2">0,09</span></div><span class="u">aprecieri la 100 de vizualizări, reclamă de studio</span></div>
+      <div><h3>Reclama de studio cumpără vizualizări, nu atenție.</h3><p>Clipurile cu modele în studio și text de reducere strâng vizualizări, dar aproape nicio reacție. Clipurile cu oameni reali din meserie adună de zeci de ori mai multe reacții. Pe TikTok, și reclama trebuie să arate ca un clip al unui om din spital.</p>
+        <div class="rows" id="chart" data-max="13.1">
+          <div class="row"><div>FIGS<small>film de 8 Martie</small></div><div class="t"><b data-v="13.1"></b></div><div class="v">13,1</div></div>
+          <div class="row"><div>Dapsis<small>„POV” pe hol, România</small></div><div class="t"><b data-v="7.0"></b></div><div class="v">7,0</div></div>
+          <div class="row"><div>Mandala<small>testul cu apă</small></div><div class="t"><b data-v="5.7"></b></div><div class="v">5,7</div></div>
+          <div class="row"><div>Jaanuu<small>rezidenții noi</small></div><div class="t"><b data-v="2.7"></b></div><div class="v">2,7</div></div>
+          <div class="row"><div>Doctor în Uniformă<small>studio</small></div><div class="t"><b data-v="0.09"></b></div><div class="v">0,09</div></div>
+          <div class="row me"><div>1ZERO1<small>reclama de Paște 2025</small></div><div class="t"><b data-v="0.04"></b></div><div class="v">0,04</div></div>
+        </div>
+        <p class="note">Aprecieri la 100 de vizualizări. Reclama de Paște a ajuns la 149.700 de oameni și a strâns 66 de aprecieri: formatul de studio dă același rezultat la toate brandurile din segment.</p>
+      </div>
+    </div>
+    <div class="fd r">
+      <div><div class="n">~<span data-c="466">466</span><small> lei</small></div><span class="u">un top și o pereche de pantaloni FIGS, în România</span></div>
+      <div><h3>FIGS vinde deja în România, mai scump.</h3><p>Magazinul FIGS pentru România afișează prețuri în lei (piesele, între 164 și 298 de lei) și transport express gratuit peste 380 de lei. Setul 1ZERO1 costă în jur de 440 de lei. Prețul premium nu e obstacolul. Concurentul pentru statut e deja aici; 1ZERO1 are avantajul că e făcut în Craiova.</p></div>
+    </div>
+    <div class="fd r">
+      <div><div class="n"><span data-c="10">10</span></div><span class="u">creatori care poartă deja 1ZERO1</span></div>
+      <div><h3>Clientele fac deja conținut.</h3><p>Pe TikTok, cel puțin zece creatori din medicină postează și etichetează 1ZERO1 din proprie inițiativă. Din clipurile lor se pot face reclame (Spark Ads), cu acordul lor, fără o filmare nouă.</p></div>
+    </div>
+    <div class="fd r">
+      <div><div class="n"><span data-c="5483">5.483</span></div><span class="u">locuri și posturi la rezidențiatul 2026</span></div>
+      <div><h3>Momentul: rezidenții noi.</h3><p>9.969 de candidați înscriși, examenul pe 15 noiembrie, repartiția pe 22–24 noiembrie. Pregătirea începe, cel mai probabil, la 1 ianuarie 2027, ca în anii trecuți. Pentru mii de medici, asta înseamnă prima uniformă de rezident.</p></div>
+    </div>
+    <div class="fd r">
+      <div><div class="n"><span data-c="71.7" data-d="1">71,7</span><small>%</small></div><span class="u">femei recunoscute ca medici, față de 88,3% bărbați</span></div>
+      <div><h3>Pentru femeile medic, statutul vizibil contează.</h3><p>Într-un studiu din SUA (JAMA Network Open, 2021, 487 de respondenți), în aceeași ținută, femeile au fost recunoscute ca medici mai rar decât bărbații. O uniformă care arată profesionist nu e un moft, e recunoaștere.</p></div>
+    </div>
   </div>
-  <p class="hint r">Și dincolo de medicină: beauty și ospitalitate, unde 1ZERO1 are deja clienți.</p>
 </div></section>
 
-<!-- 8 -->
+<!-- 04 principiul -->
 <section><div class="wrap">
-  <div class="k r">10 · Setup</div>
-  <h2 class="w" data-w>Două conturi. O singură estetică.</h2>
+  <div class="k r">04 · Principiul</div>
+  <h2 class="w" data-w>Nu reinventăm roata. Adaptăm ce a mers.</h2>
+  <p class="p r d1">Primele clipuri pornesc de la formate care au funcționat deja în segment, cu cifre publice. Fiecare idee de mai jos are sursa ei și motivul pentru care merge. Ideile proprii le testăm după ce avem primele rezultate măsurate.</p>
+  <div class="kp r">
+    <div>Statutul celui care poartă uniforma e mereu ridicat<span>FIGS a retras în 2020 o reclamă criticată de medici ca jignitoare</span></div>
+    <div>Oameni reali din medicina românească<span>fețele arată ca medici din România; clipurile realiste făcute cu AI se marchează ca AI pe TikTok</span></div>
+    <div>Clipuri scurte pentru vânzare, filme pentru statut<span>Trina Spear, CEO FIGS: „Lo-fi content works for a time. It doesn't have legs.”</span></div>
+    <div>Filmăm în afara turei<span>fără pacienți, fără fișe și fără date în cadru</span></div>
+    <div>Colaborările plătite se marchează<span>conținut comercial, conform regulilor TikTok</span></div>
+  </div>
+</div></section>
+
+<!-- 05 conturile -->
+<section><div class="wrap">
+  <div class="k r">05 · Conturile</div>
+  <h2 class="w" data-w>Două conturi, două roluri.</h2>
   <div class="acc r">
-    <div><b>@1zero1.ro · existent</b><h3>Ads</h3><p>Reclamele plătite din TikTok Ads Manager. Din ianuarie 2026, orice campanie trebuie legată de un cont.</p></div>
-    <div><b>Cont nou</b><h3>Organic</h3><p>Serii, creatori, behind the scenes. Nicio reclamă, ca să crească curat.</p></div>
+    <div><b>@1zero1.ro · existent</b><h3>Reclame</h3><p>Aici rulează reclamele plătite. Din ianuarie 2026, orice campanie nouă pe TikTok trebuie legată de un cont, iar acesta poartă deja numele brandului.</p></div>
+    <div><b>Cont nou</b><h3>Organic</h3><p>Serii publicate de trei ori pe săptămână, fără reclame. Aici crește comunitatea. Clipurile care merg cel mai bine trec apoi în contul de reclame.</p></div>
+  </div>
+</div></section>
+
+<!-- 06 reclame -->
+<section><div class="wrap">
+  <div class="k r">06 · Contul de reclame · @1zero1.ro</div>
+  <h2 class="w" data-w>Cinci reclame, fiecare cu sursa ei.</h2>
+  <div class="cards">
+
+    <article class="card r">
+      <div class="ct"><span>Reclame · @1zero1.ro</span><em>R1</em></div>
+      <h3>Reclame din clipurile clientelor</h3>
+      <div class="nums"><div><b>91%</b><span>din publicul creatorilor FIGS vine prin cei care colaborează repetat</span></div><div><b>+43%</b><span>conversii, Spark Ads față de reclamele obișnuite</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>FIGS: 3.682 de postări sponsorizate în 12 luni; creatorii care colaborează repetat aduc 91% din publicul atins (Modash, firmă de analiză, decembrie 2026). Spark Ads făcute din clipurile creatorilor: +43% conversii (date TikTok, ianuarie 2025). Mandala le cere ambasadorilor dreptul de a le promova clipurile.</dd>
+        <dt>De ce merge</dt><dd>Omul vede un coleg din spital, nu o reclamă. Recomandarea vine de la cineva în care are deja încredere.</dd>
+        <dt>La 1ZERO1</dt><dd>Cerem acordul creatorilor care postează deja 1ZERO1 (de exemplu <a href="https://www.tiktok.com/@jeni.suciu/video/7633811558941904150">@jeni.suciu</a>, <a href="https://www.tiktok.com/@soranacristina07/video/7612386073372658966">@soranacristina07</a>, <a href="https://www.tiktok.com/@bogdanlcb/video/7347388658556652833">@bogdanlcb</a>) și promovăm clipurile lor existente, fiecare cu codul lui de reducere.</dd>
+        <dt>Contul</dt><dd>Reclame. Primul test, cel mai rapid.</dd>
+      </dl>
+    </article>
+
+    <article class="card r d1">
+      <div class="ct"><span>Reclame · @1zero1.ro</span><em>R2</em></div>
+      <h3>„Se vede.”</h3>
+      <div class="nums"><div><b>3,2 mil.</b><span>vizualizări</span></div><div><b>6 s</b><span>durată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>Mandala, o ambasadoare în uniformă, cu textul <q>Girl whatever, you literally save lives for a living (&amp; look good doing it)</q>. <a href="https://www.tiktok.com/@mandalascrubs/video/7597241970397875487">Clipul</a></dd>
+        <dt>De ce merge</dt><dd>O singură idee în 6 secunde: mândria meseriei și uniforma care o arată. Un clip atât de scurt se vede ușor până la capăt.</dd>
+        <dt>La 1ZERO1</dt><dd>Aceeași rezidentă, pe holul unui spital românesc, în SIENA, modelul nou: la fiecare tăietură poartă altă culoare. Textul <q>Ai muncit pentru asta. Se vede.</q> și logo la final. Prima variantă, de test, poate fi făcută cu AI și marcată ca AI; varianta finală, cu o ambasadoare reală.</dd>
+        <dt>Contul</dt><dd>Reclame, testat și pe contul organic.</dd>
+      </dl>
+    </article>
+
+    <article class="card r">
+      <div class="ct"><span>Reclame · @1zero1.ro</span><em>R3</em></div>
+      <h3>Testul de 7 secunde</h3>
+      <div class="nums"><div><b>6,8 mil.</b><span>vizualizări, FIGS, 10 s</span></div><div><b>2,4 mil.</b><span>vizualizări, Mandala, 7 s</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>FIGS, <q>POV: you have to bend over while wearing scrubs</q>: 507.600 de aprecieri (<a href="https://www.tiktok.com/@wearfigs/video/7483635788459068718">clipul</a>). Mandala, apă vărsată pe uniformă care nu se pătează: 137.400 de aprecieri (<a href="https://www.tiktok.com/@mandalascrubs/video/7177898842254265642">clipul</a>).</dd>
+        <dt>De ce merge</dt><dd>Arată în câteva secunde de ce costă mai mult: materialul. Dovada înlocuiește promisiunea.</dd>
+        <dt>La 1ZERO1</dt><dd>LINEA: aplecat, întins după un raft, așezat pe vine, cu textul pe ecran. Arătăm doar ce materialul face cu adevărat; fiecare test îl facem întâi noi.</dd>
+        <dt>Contul</dt><dd>Reclame.</dd>
+      </dl>
+    </article>
+
+    <article class="card r d1">
+      <div class="ct"><span>Reclame · @1zero1.ro</span><em>R4</em></div>
+      <h3>Proba de acasă</h3>
+      <div class="nums"><div><b>top 16%</b><span>la rata de clic, între reclamele din industria ei</span></div><div><b>23.000</b><span>aprecieri</span></div><div><b>18 s</b><span>durată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>TikTok Creative Center, Top Ads, SUA: Uniform Advantage, singurul brand de uniforme medicale din clasament, cu buget mare, reclamă arătată celor care au văzut produsul pe site. Uniforma împăturită pe pat, proba, buzunarele, întoarcerea. <a href="https://ads.tiktok.com/business/creativecenter/topads/7229059576765759490/pc/en">Reclama</a></dd>
+        <dt>De ce merge</dt><dd>Răspunde la întrebările de dinainte de cumpărare: cum arată, cum cade, ce încape în buzunare. După datele TikTok, cele mai multe clicuri vin la secundele 2, 10 și 12.</dd>
+        <dt>La 1ZERO1</dt><dd>O clientă reală, acasă, cu același traseu. Reclama o văd doar cei care au deschis produsul pe 1zero1.ro și n-au cumpărat.</dd>
+        <dt>Contul</dt><dd>Reclame, pentru cei care au vizitat site-ul.</dd>
+      </dl>
+    </article>
+
+    <article class="card r">
+      <div class="ct"><span>Reclame și organic</span><em>R5</em></div>
+      <h3>Culoarea în ediție limitată</h3>
+      <div class="nums"><div><b>1,8 mil.</b><span>vizualizări, lansarea culorilor FIGS</span></div><div><b>&lt; 1 zi</b><span>o colaborare FIGS, epuizată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>FIGS, <q>Guess the color FIGS edition</q>: 92.500 de aprecieri, 49 s (<a href="https://www.tiktok.com/@wearfigs/video/7475127425232555310">clipul</a>). La conferințele cu investitorii din 2026, FIGS spune că culorile limitate și colaborările se epuizează repede.</dd>
+        <dt>De ce merge</dt><dd>Raritatea întărește statutul: culoarea nu o are toată lumea.</dd>
+        <dt>La 1ZERO1</dt><dd>Fiecare culoare nouă are 5–6 clipuri gata înainte de lansare. Unde stocul e limitat, o spunem clar.</dd>
+        <dt>Contul</dt><dd>Organic înainte de lansare, reclame la lansare.</dd>
+      </dl>
+    </article>
+
+  </div>
+</div></section>
+
+<!-- 07 organic -->
+<section><div class="wrap">
+  <div class="k r">07 · Contul organic · cont nou</div>
+  <h2 class="w" data-w>Patru serii. Trei clipuri pe săptămână.</h2>
+  <div class="cards">
+
+    <article class="card r">
+      <div class="ct"><span>Organic · cont nou</span><em>O1</em></div>
+      <h3>„Am intrat.” Rezidenții noi</h3>
+      <div class="nums"><div><b>239.100</b><span>vizualizări, cel mai văzut clip Jaanuu</span></div><div><b>26 s</b><span>durată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>Jaanuu, Match Day, ziua în care studenții americani află unde fac rezidențiatul: rezidenți noi cu un panou <q>I MATCHED!</q>, cu specialitatea și spitalul. <a href="https://www.tiktok.com/@jaanuu/video/7484777899329867039">Clipul</a></dd>
+        <dt>De ce merge</dt><dd>E cea mai mare zi de statut din cariera unui medic tânăr. Brandul stă lângă acest moment.</dd>
+        <dt>La 1ZERO1</dt><dd>Rezidenți din Craiova, în prima uniformă 1ZERO1, cu un carton <q>Rezident · specialitatea · spitalul</q>. Publicat la începutul pregătirii, cel mai probabil în ianuarie.</dd>
+        <dt>Contul</dt><dd>Organic; cele mai bune clipuri devin reclame.</dd>
+      </dl>
+    </article>
+
+    <article class="card r d1">
+      <div class="ct"><span>Organic · cont nou</span><em>O2</em></div>
+      <h3>Femeile din medicina românească</h3>
+      <div class="nums"><div><b>22,9 mil.</b><span>vizualizări</span></div><div><b>3 mil.</b><span>aprecieri</span></div><div><b>90 s</b><span>durată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>FIGS, <q>Women in medicine? NEVER CHANGE.</q>, martie 2026 (<a href="https://www.tiktok.com/@wearfigs/video/7613072940682251551">clipul</a>). Trina Spear, CEO FIGS: <q>People watched all 90 seconds</q>. Varianta din 2025, cu medici-creatori: 2,8 mil. de vizualizări (<a href="https://www.tiktok.com/@wearfigs/video/7478821837686738222">clipul</a>).</dd>
+        <dt>De ce merge</dt><dd>Celebrează identitatea, nu produsul. Fiecare femeie medic se recunoaște și îl trimite mai departe: 233.300 de distribuiri.</dd>
+        <dt>La 1ZERO1</dt><dd>Medici din Craiova și din centrele universitare de medicină, filmate ca un film scurt, cu scene din povești reale. Publicat pe 8 Martie.</dd>
+        <dt>Contul</dt><dd>Organic, apoi reclame.</dd>
+      </dl>
+    </article>
+
+    <article class="card r">
+      <div class="ct"><span>Organic · cont nou</span><em>O3</em></div>
+      <h3>Echipa pe hol</h3>
+      <div class="nums"><div><b>877.200</b><span>vizualizări</span></div><div><b>27.400</b><span>distribuiri</span></div><div><b>9 s</b><span>durată</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>Dapsis, România: un grup de tinere în uniforme Dapsis pe holul unui spital, cu text <q>POV</q> (<a href="https://www.tiktok.com/@dapsisro/video/7711306329285053718">clipul</a>). Tot la ei, <q>Pov: ajungi la stagiul de la 8 dim cu costumul nou</q>: 160.400 de vizualizări (<a href="https://www.tiktok.com/@dapsisro/video/7688649934626753814">clipul</a>).</dd>
+        <dt>De ce merge</dt><dd>Oameni reali din spitalele românești și o situație în care publicul se recunoaște. Se trimite între colegi.</dd>
+        <dt>La 1ZERO1</dt><dd>Varianta premium: echipa unei clinici în culorile 1ZERO1, mers lent, sunet curat, text despre meserie. Fără glume pe seama altora: la FIGS, clipurile de umor au 0,70 din vizualizările obișnuite ale contului (Virlo, firmă de analiză).</dd>
+        <dt>Contul</dt><dd>Organic.</dd>
+      </dl>
+    </article>
+
+    <article class="card r d1">
+      <div class="ct"><span>Organic · cont nou</span><em>O4</em></div>
+      <h3>Povești reale</h3>
+      <div class="nums"><div><b>1,83×</b><span>vizualizări, clipurile FIGS despre medici reali</span></div></div>
+      <dl>
+        <dt>Sursa</dt><dd>Bené Eaton, care conduce marketingul FIGS, despre campaniile lor: <q>Every single scene that we shot came from an actual story.</q> Clipurile FIGS despre medici reali au de 1,83 ori vizualizările unui clip obișnuit al contului (Virlo, firmă de analiză).</dd>
+        <dt>De ce merge</dt><dd>Oamenii urmăresc oameni. O poveste adevărată nu poate fi copiată de alt brand.</dd>
+        <dt>La 1ZERO1</dt><dd>Câte un medic care poartă 1ZERO1, 30–45 de secunde: de ce a ales meseria, cum arată o tură, ce poartă. Serie săptămânală.</dd>
+        <dt>Contul</dt><dd>Organic.</dd>
+      </dl>
+    </article>
+
   </div>
   <div class="g3">
-    <div class="stat r"><b>5</b><span>creatori din lumea medicală până la 15 februarie, fiecare cu codul lui</span></div>
-    <div class="stat r d1"><b>1</b><span>zi de shooting 1ZERO1, cam 15 clipuri: model, videograf, locație, editor</span></div>
-    <div class="stat r d2"><b>3</b><span>clipuri pe săptămână pe contul organic</span></div>
+    <div class="stat r"><b>3</b><span>clipuri pe săptămână pe contul organic</span></div>
+    <div class="stat r d1"><b>5</b><span>creatori din lumea medicală până la 15 februarie, fiecare cu codul lui</span></div>
+    <div class="stat r d2"><b>1</b><span>film mare pe 8 Martie</span></div>
   </div>
 </div></section>
 
-<!-- 9 timeline -->
+<!-- 08 calendar -->
 <section><div class="wrap">
-  <div class="k r">11 · Roadmap</div>
+  <div class="k r">08 · Calendar</div>
   <h2 class="w" data-w>Primele luni.</h2>
   <div class="tl" id="tl"><div class="fill" id="fill"></div>
-    <div class="it r"><div class="m">Decembrie</div><h4>Pregătire</h4><p>Contul nou, lista de creatori, estetica fixată.</p></div>
-    <div class="it r"><div class="m">Ianuarie</div><h4>Primele 12 clipuri</h4><p>3 pe săptămână. Contractele cu creatorii.</p></div>
-    <div class="it r"><div class="m">Până la 15 februarie</div><h4>5 creatori și shootingul</h4><p>Cerința din brief, îndeplinită.</p></div>
-    <div class="it r"><div class="m">Martie</div><h4>30+ clipuri</h4><p>Alegem cele 5 care au mers cel mai bine.</p></div>
-    <div class="it r"><div class="m">Aprilie</div><h4>Ads</h4><p>Clipurile câștigătoare devin Spark Ads.</p></div>
-    <div class="it r"><div class="m">Apoi</div><h4>Toată țara</h4><p>Câte un ambasador în fiecare centru universitar de medicină.</p></div>
+    <div class="it r"><div class="m">Decembrie</div><h4>Pregătire</h4><p>Contul organic deschis. Acordurile pentru reclame cu creatorii care poartă deja 1ZERO1. Primii rezidenți noi din Craiova care vor să apară în seria „Am intrat.”</p></div>
+    <div class="it r"><div class="m">Ianuarie</div><h4>„Am intrat.” și primele reclame</h4><p>Rezidenții noi încep pregătirea. Primele reclame din clipurile clientelor. Trei clipuri pe săptămână pe contul organic.</p></div>
+    <div class="it r"><div class="m">Până la 15 februarie</div><h4>Cinci creatori și filmarea 1ZERO1</h4><p>Cinci creatori din lumea medicală, fiecare cu codul lui. O zi de filmare cu oameni reali.</p></div>
+    <div class="it r"><div class="m">8 Martie</div><h4>Femeile din medicina românească</h4><p>Filmul mare al primului trimestru.</p></div>
+    <div class="it r"><div class="m">După 8 Martie</div><h4>Câștigătoarele devin reclame</h4><p>Clipurile organice care au mers cel mai bine trec în contul de reclame. Începem testele cu idei proprii.</p></div>
   </div>
 </div></section>
 
-<!-- 10 -->
+<!-- 09 ce măsurăm -->
 <section><div class="wrap">
-  <div class="k r">12 · KPI</div>
-  <h2 class="w" data-w>Vânzări, nu doar views.</h2>
+  <div class="k r">09 · Ce măsurăm</div>
+  <h2 class="w" data-w>Reacții și vânzări, nu doar vizualizări.</h2>
   <div class="kp r">
+    <div>Aprecieri, salvări și distribuiri la 100 de vizualizări<span>arată dacă oamenii reacționează sau doar derulează; reperele: Dapsis 7, reclama de studio 0,09</span></div>
     <div>Cât din clip se vede<span>dacă începutul ține omul în fața ecranului</span></div>
-    <div>Salvări și distribuiri<span>oamenii vor să revină sau să-l arate unui coleg</span></div>
-    <div>Vizite pe site<span>de la „am văzut” la „vreau”</span></div>
-    <div>Vânzări pe codurile creatorilor<span>ce aduce fiecare clip, în lei</span></div>
+    <div>Rata de clic pe reclame<span>reper: reclama Uniform Advantage, în primele 16% din industria ei la rata de clic (Top Ads)</span></div>
+    <div>Vânzări pe codurile creatorilor<span>ce aduce fiecare om, în lei</span></div>
+    <div>Urmăritori noi pe contul organic<span>dacă seriile adună public</span></div>
   </div>
-  <p class="src">Surse: profilurile TikTok @lululemon, @wearfigs, @adanola, @vuoriclothing, @jaanuu, @doctorinuniforma_ro, @1zero1.ro (16.12.2026); prețurile de pe 1zero1.ro și drinuniforma.ro/costume-medicale (16.12.2026); <a href="https://datareportal.com/reports/digital-2026-romania">DataReportal, Digital 2026 Romania</a>; <a href="https://www.sec.gov/Archives/edgar/data/1846576/000162828026012291/figs-q42025xearningsreleas.htm">FIGS, rezultatele pe 2025</a>; <a href="https://ads.tiktok.com/business/en-US/blog/spark-ads-101-make-tiktoks-into-ads">TikTok, Spark Ads 101</a> (test intern, 2022); <a href="https://ads.tiktok.com/help/article/about-changes-coming-to-custom-identity">TikTok Ads Help, Custom Identity</a>; brieful 1ZERO1.</p>
 </div></section>
 
-<footer><div class="wrap">Matei Tudor · pentru 1ZERO1 · decembrie 2026</div></footer>
+<!-- 10 surse -->
+<section style="padding-top:6vh"><div class="wrap">
+  <div class="k r">10 · Surse</div>
+  <ol class="src">
+    <li>Clipuri citite pe TikTok pe 17.12.2026: <a href="https://www.tiktok.com/@wearfigs/video/7613072940682251551">FIGS, Women in medicine</a>; <a href="https://www.tiktok.com/@wearfigs/video/7483635788459068718">FIGS, bend over</a>; <a href="https://www.tiktok.com/@wearfigs/video/7478821837686738222">FIGS, Celebrating women in medicine</a>; <a href="https://www.tiktok.com/@wearfigs/video/7475127425232555310">FIGS, Guess the color</a>; <a href="https://www.tiktok.com/@mandalascrubs/video/7597241970397875487">Mandala, ambasadoarea</a>; <a href="https://www.tiktok.com/@mandalascrubs/video/7177898842254265642">Mandala, testul cu apă</a>; <a href="https://www.tiktok.com/@jaanuu/video/7484777899329867039">Jaanuu, rezidenții noi</a>; <a href="https://www.tiktok.com/@dapsisro/video/7711306329285053718">Dapsis, POV pe hol</a>; <a href="https://www.tiktok.com/@dapsisro/video/7688649934626753814">Dapsis, stagiul de la 8</a>; <a href="https://www.tiktok.com/@doctorinuniforma_ro/video/7473089149440953622">Doctor în Uniformă, Ce culori se poartă</a>; <a href="https://www.tiktok.com/@1zero1.ro/video/7493520597373160737">1ZERO1, Easter SALE</a>.</li>
+    <li><a href="https://ads.tiktok.com/business/creativecenter/topads/7229059576765759490/pc/en">TikTok Creative Center, Top Ads: Uniform Advantage</a> (17.12.2026).</li>
+    <li><a href="https://www.wearfigs.com/en-RO/collections/best-sellers-womens-apac">FIGS, magazinul pentru România</a> (prețuri în lei, 17.12.2026); prețul setului 1ZERO1, de pe 1zero1.ro.</li>
+    <li>Xun și colab., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8325071">Public Perceptions of Physician Attire and Professionalism in the US</a>, JAMA Network Open, 2021.</li>
+    <li>Rezidențiat 2026: <a href="https://www.edupedu.ro/concursul-de-rezidentiat-2026-are-loc-duminica-15-noiembrie-absolventii-de-medicina-si-farmacie-intra-in-sali-de-la-830-iar-proba-dureaza-patru-ore-regulile-complete/">examenul</a>; <a href="https://www.edupedu.ro/repartitia-la-rezidentiat-2026-incepe-duminica-22-noiembrie-si-dureaza-trei-zile-reguli-pentru-procesul-de-alegere-a-locurilor-si-posturilor-scoase-la-concurs/amp/">repartiția</a>; <a href="https://cursdeguvernare.ro/rezidentiat-2026-9969-candidati-pentru-5-483-locuri-si-posturi.html">candidați și locuri</a>; <a href="https://cdn.umfcluj.ro/uploads/2026/05/Metodologia-de-admitere-la-rezidentiat-cetateni-din-state-terte-UE-2027_VF.pdf">începutul pregătirii</a> (UMF Cluj).</li>
+    <li>FIGS: <a href="https://www.shopify.com/blog/figs-scrubs-brand-from-trunk-to-traded">interviul cu Trina Spear</a> (Shopify, 30.11.2026); <a href="https://www.linkinbio.news/p/scrubs-figs-cmo-social-media">interviul cu Bené Eaton</a> (02.04.2026); conferințele cu investitorii: <a href="https://s25.q4cdn.com/735053751/files/doc_financials/2026/q2/FIGS-2Q26-Transcript.pdf">T2 2026</a>, <a href="https://s25.q4cdn.com/735053751/files/content_files/FIGS-3Q26-Transcript.pdf">T3 2026</a>; <a href="https://goodmorningamerica.com/news/story/scrubs-brand-figs-fire-insensitive-ad-featuring-female-73599673">reclama retrasă în 2020</a>.</li>
+    <li>Firme de analiză: <a href="https://virlo.ai/brands/figs">Virlo, FIGS</a> (20.11.2026); <a href="https://www.modash.io/breakdowns/figs-influencer-marketing-strategy">Modash, FIGS</a> (08.12.2026).</li>
+    <li>TikTok: <a href="https://ads.tiktok.com/business/creativecenter/quicktok/online/return-on-influence-tiktok-creative-impact/pc/en">Creative Impact</a> (Spark Ads din clipurile creatorilor, ianuarie 2025); <a href="https://ads.tiktok.com/help/article/about-changes-coming-to-custom-identity">Custom Identity</a> (campanii legate de un cont). <a href="https://mandalascrubs.com/pages/ambassador-application-spring-2026">Mandala, formularul pentru ambasadori</a>.</li>
+  </ol>
+</div></section>
+
+<footer><div class="wrap">Matei Tudor · pentru 1ZERO1 · decembrie 2026 · date citite pe 17.12.2026</div></footer>
 
 <script>
-// split words
-document.querySelectorAll('[data-w]').forEach(el=>{el.innerHTML=el.textContent.split(' ').map((w,i)=>`<span style="transition-delay:${i*70}ms">${w}</span>`).join(' ')});
+document.querySelectorAll('[data-w]').forEach(el=>{el.innerHTML=el.textContent.split(' ').map((w,i)=>`<span style="transition-delay:${i*60}ms">${w}</span>`).join(' ')});
 const fmt=(v,d)=>d?v.toFixed(d).replace('.',','):Math.round(v).toLocaleString('ro-RO');
 function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.c,d=+(el.dataset.d||0),s=performance.now();const f=n=>{const p=Math.min(1,(n-s)/1400),e=1-Math.pow(1-p,3);el.textContent=fmt(t*e,d);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll('[data-c]').forEach(count);if(t.id==='chart'){const mx=20500;t.querySelectorAll('[data-v]').forEach((b,i)=>setTimeout(()=>b.style.width=(b.dataset.v/mx*100)+'%',i*90))}io.unobserve(t)}),{threshold:.25});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll('[data-c]').forEach(count);if(t.id==='chart'){const mx=+t.dataset.max;t.querySelectorAll('[data-v]').forEach((b,i)=>setTimeout(()=>b.style.width=Math.max(.6,b.dataset.v/mx*100)+'%',i*90))}io.unobserve(t)}),{threshold:.2});
 document.querySelectorAll('.r,.w,#chart,.stat').forEach(el=>io.observe(el));
-const bar=document.getElementById('bar'),story=document.getElementById('story'),steps=story.querySelectorAll('.s'),tl=document.getElementById('tl'),fill=document.getElementById('fill');
-function onScroll(){const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-innerHeight)*100)+'%';
- const r=story.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-innerHeight)));const i=Math.floor(p*steps.length);steps.forEach((s,j)=>{s.classList.toggle('on',j===i);if(j===i)s.querySelectorAll('[data-c]').forEach(count)});
- const t=tl.getBoundingClientRect();fill.style.height=Math.max(0,Math.min(t.height-16,innerHeight*.6-t.top))+'px'}
+const bar=document.getElementById('bar'),tl=document.getElementById('tl'),fill=document.getElementById('fill');
+function onScroll(){const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-innerHeight)*100)+'%';const t=tl.getBoundingClientRect();fill.style.height=Math.max(0,Math.min(t.height-16,innerHeight*.6-t.top))+'px'}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 </script>
 </body>
