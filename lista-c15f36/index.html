@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ecece9">
+<title>Accese pentru ads</title>
+<style>
+:root{--fond:#ecece9;--card:#fff;--text:#141414;--stins:#6b6b67;--linie:#e4e4e0;--gri:#8a8a86;--albastru:#1679d3}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fond);color:var(--text);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:36px 16px calc(48px + env(safe-area-inset-bottom))}
+h1{font-size:28px;letter-spacing:-.02em;line-height:1.15}
+.sub{color:var(--stins);margin-top:8px}
+.stare{display:flex;align-items:center;gap:12px;margin:20px 0 4px;font-size:14px;color:var(--stins);font-variant-numeric:tabular-nums}
+.bara{flex:1;height:6px;border-radius:3px;background:#d9d9d6;overflow:hidden}
+.bara i{display:block;height:100%;width:0;background:var(--text);transition:width .3s}
+h2{font-size:14px;font-weight:600;color:var(--stins);margin:24px 4px 8px}
+ul{list-style:none;padding:0;background:var(--card);border-radius:14px;overflow:hidden}
+li{display:flex;align-items:stretch}
+li+li{border-top:1px solid var(--linie)}
+.rand{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rand:active{background:#f6f6f4}
+.rand:focus-visible,.x:focus-visible,form :focus-visible{outline:2px solid var(--albastru);outline-offset:-2px}
+.nume{flex:1;min-width:0;overflow-wrap:anywhere}
+.nume small{display:block;color:var(--stins);font-size:14px}
+.semn{display:flex;flex-direction:column;align-items:flex-end;gap:1px;font-size:12px;color:var(--stins);flex:none;min-width:66px}
+.semn svg{height:20px;display:block}
+.trimis .semn svg{color:var(--gri)}
+.confirmat .semn{color:var(--albastru)}
+.cerc{width:22px;height:22px;border:2px solid #bdbdb8;border-radius:50%}
+.x{border:0;background:none;color:var(--stins);font-size:20px;width:44px;cursor:pointer}
+form{display:flex;gap:8px;margin-top:24px}
+input{flex:1;min-width:0;font:inherit;padding:12px 14px;border:1px solid #cfcfca;border-radius:12px;background:var(--card);color:inherit}
+form button{font:inherit;font-weight:600;padding:0 18px;border:0;border-radius:12px;background:var(--text);color:#fff;cursor:pointer}
+#mesaj{min-height:22px;margin-top:12px;font-size:14px;color:#a3261b}
+@media (prefers-reduced-motion:reduce){.bara i{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Accese pentru ads</h1>
+<p class="sub" id="sub">Se încarcă…</p>
+<div id="tot" hidden>
+<div class="stare"><span id="numar"></span><div class="bara"><i id="plin"></i></div></div>
+<div id="lista"></div>
+<form id="adauga"><input id="nou" maxlength="80" placeholder="Lipsește ceva?" aria-label="Lipsește ceva? Scrie aici" autocomplete="off"><button>Adaugă</button></form>
+</div>
+<p id="mesaj" role="status"></p>
+<noscript>Pagina are nevoie de JavaScript.</noscript>
+</main>
+<script>
+const API = 'https://lista-c15f36.darpc.workers.dev/';
+const cheie = location.hash.slice(1);
+const $ = id => document.getElementById(id);
+const O_BIFA = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2L16.5 5.5"/></svg>';
+const DOUA = '<svg viewBox="0 0 28 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5l4.2 4.2L16 5.5"/><path d="M13.4 14l.8.7L23 5.5"/></svg>';
+let rol = null, ultima = '', ocupat = 0;
+
+async function cere(corp) {
+  const r = await fetch(API, { method: corp ? 'POST' : 'GET', cache: 'no-store',
+    headers: { 'x-cheie': cheie, ...(corp && { 'content-type': 'application/json' }) },
+    body: corp && JSON.stringify(corp) });
+  const d = await r.json();
+  if (!r.ok) throw Object.assign(new Error(d.eroare), { status: r.status });
+  return d;
+}
+function el(tag, clasa, text) { const e = document.createElement(tag); if (clasa) e.className = clasa; if (text) e.textContent = text; return e; }
+
+function arata(d) {
+  const acum = JSON.stringify(d.randuri);
+  if (acum === ultima) return;
+  ultima = acum; rol = d.rol;
+  $('tot').hidden = false;
+  $('sub').textContent = rol === 'alex'
+    ? 'Apasă pe rând după ce ai trimis accesul. Bifa devine dublă când îl confirmă Matei.'
+    : 'O bifă: Alex l-a trimis. Apasă pe rând când accesul merge și bifa devine dublă.';
+  const focus = document.activeElement?.dataset?.id;
+  const grupuri = new Map();
+  for (const r of d.randuri) grupuri.set(r.grup, [...(grupuri.get(r.grup) ?? []), r]);
+  // „Primite deja” rămâne ultimul
+  const ordine = [...grupuri].sort((a, b) => (a[0] === 'Primite deja') - (b[0] === 'Primite deja'));
+  $('lista').replaceChildren(...ordine.flatMap(([g, rr]) => {
+    const ul = el('ul');
+    for (const r of rr) {
+      const stare = r.confirmat ? 'confirmat' : r.trimis ? 'trimis' : '';
+      const li = el('li', stare), b = el('button', 'rand');
+      b.type = 'button'; b.dataset.id = r.id;
+      b.setAttribute('aria-pressed', String(!!(rol === 'alex' ? r.trimis || r.confirmat : r.confirmat)));
+      const n = el('span', 'nume', r.nume); if (r.detaliu) n.append(el('small', '', r.detaliu));
+      const s = el('span', 'semn');
+      if (stare) { s.innerHTML = r.confirmat ? DOUA : O_BIFA; s.append(el('span', '', r.confirmat ? 'Confirmat' : 'Trimis')); }
+      else s.append(el('span', 'cerc'));
+      b.append(n, s);
+      b.onclick = () => apasa(r);
+      li.append(b);
+      if (r.adaugat && !r.confirmat && (rol === 'matei' || r.adaugat === rol)) {
+        const x = el('button', 'x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Șterge ' + r.nume);
+        x.onclick = () => trimite({ fa: 'sterge', id: r.id }); li.append(x);
+      }
+      ul.append(li);
+    }
+    return [el('h2', '', g), ul];
+  }));
+  if (focus) document.querySelector(`[data-id="${focus}"]`)?.focus();
+  const gata = d.randuri.filter(r => r.confirmat).length;
+  $('numar').textContent = `${gata} din ${d.randuri.length} confirmate`;
+  $('plin').style.width = 100 * gata / d.randuri.length + '%';
+}
+function apasa(r) {
+  if (rol === 'alex' && r.confirmat) { $('mesaj').textContent = 'Matei a confirmat deja accesul acesta.'; return; }
+  trimite({ fa: 'bifa', id: r.id, pus: !(rol === 'alex' ? r.trimis : r.confirmat) });
+}
+async function trimite(corp) {
+  ocupat++; $('mesaj').textContent = '';
+  try { const d = await cere(corp); arata(d); $('mesaj').textContent = d.eroare ?? ''; return !d.eroare; }
+  catch { $('mesaj').textContent = 'Nu s-a salvat. Verifică internetul și apasă din nou.'; return false; }
+  finally { ocupat--; }
+}
+async function reia() {
+  if (document.hidden || ocupat) return;
+  try { const d = await cere(); if (!ocupat) arata(d); if (!rol) rol = d.rol; }
+  catch (e) {
+    if (e.status === 403) { $('sub').textContent = 'Linkul nu e complet. Deschide-l din nou din mesajul primit.'; clearInterval(ceas); }
+    else if (!ultima) $('sub').textContent = 'Lista nu s-a încărcat. Verifică internetul; încerc din nou singură.';
+  }
+}
+$('adauga').onsubmit = async e => { e.preventDefault(); if (await trimite({ fa: 'adauga', nume: $('nou').value })) $('nou').value = ''; };
+document.addEventListener('visibilitychange', reia);
+window.addEventListener('hashchange', () => location.reload());
+const ceas = setInterval(reia, 6000);
+reia();
+</script>
+</body>
+</html>
